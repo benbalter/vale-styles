@@ -1,0 +1,6 @@
+$ cdf ${REPO}/fixtures/AIPatterns.NegationList
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:1:AIPatterns.NegationList:'Not a framework. Not a library. Not' stacks three negations. Say what it is instead of listing what it isn't.
+test.md:5:6:AIPatterns.NegationList:'not fast, not cheap, and not' stacks three negations. Say what it is instead of listing what it isn't.
+test.md:7:1:AIPatterns.NegationList:'Not here, not now, not' stacks three negations. Say what it is instead of listing what it isn't.
+test.md:19:1:AIPatterns.NegationList:'Not Ben’s idea. Not a plan. Not' stacks three negations. Say what it is instead of listing what it isn't.

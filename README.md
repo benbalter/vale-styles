@@ -89,6 +89,7 @@ the patterns that are near zero in Ben's pre-2023 posts.
 | `LabelAndExplain` | warning | "The catch: ..." label-and-colon reveals. |
 | `MetaCommentary` | error | "Let's dive into", "Let's explore". |
 | `MicDrop` | suggestion | Stock closers ("Full stop.", "And it shows."). |
+| `NegationList` | suggestion | Three negations in a row ("Not a framework. Not a library. Not a platform."). |
 | `PerformativeEnthusiasm` | error | "Great question!", "Excellent point!". |
 | `PlainWords` | warning | Inflated words with plain substitutes. |
 | `Puffery` | warning | Importance puffery ("a pivotal moment", "plays a crucial role"). |
