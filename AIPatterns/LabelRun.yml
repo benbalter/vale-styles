@@ -1,0 +1,9 @@
+extends: occurrence
+message: "Three or more 'Label: detail' setups in one paragraph. Turn some into real sentences."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/LabelRun.yml
+level: suggestion
+scope: paragraph
+max: 2
+# One "Label: detail" is fine. A run of them in one paragraph is the colon
+# pileup that replacing em dashes with colons produces.
+token: '\b[A-Z][\w''’-]*(?: [\w''’-]+){0,3}: [a-z]'

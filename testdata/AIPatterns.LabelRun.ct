@@ -1,0 +1,4 @@
+$ cdf ${REPO}/fixtures/AIPatterns.LabelRun
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:1:AIPatterns.LabelRun:Three or more 'Label: detail' setups in one paragraph. Turn some into real sentences.
+test.md:5:1:AIPatterns.LabelRun:Three or more 'Label: detail' setups in one paragraph. Turn some into real sentences.

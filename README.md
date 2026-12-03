@@ -87,6 +87,7 @@ the patterns that are near zero in Ben's pre-2023 posts.
 | `Fingerprints` | error | Generation fingerprints ("as an AI language model", leaked citation markup). |
 | `Flourishes` | warning | Dramatic flourishes ("Buckle up", "Let that sink in"). |
 | `LabelAndExplain` | warning | "The catch: ..." label-and-colon reveals. |
+| `LabelRun` | suggestion | Three or more "Label: detail" setups in one paragraph, the colon pileup from swapping out em dashes. |
 | `MetaCommentary` | error | "Let's dive into", "Let's explore". |
 | `MicDrop` | suggestion | Stock closers ("Full stop.", "And it shows."). |
 | `NegationList` | suggestion | Three negations in a row ("Not a framework. Not a library. Not a platform."). |
