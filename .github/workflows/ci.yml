@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 10
     env:
       # renovate: datasource=github-releases depName=errata-ai/vale extractVersion=^v(?<version>.*)$
-      VALE_VERSION: 3.28.1
+      VALE_VERSION: 3.29.0
     steps:
       - name: Checkout
         uses: actions/checkout@v7
