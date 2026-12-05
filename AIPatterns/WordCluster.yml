@@ -1,0 +1,10 @@
+extends: occurrence
+message: "Three or more words from the AI-cluster list (empower, foster, facilitate, crucial, showcase...) in one paragraph. Each is fine alone; together they read as generated. Swap one for the specific thing."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/WordCluster.yml
+level: suggestion
+scope: paragraph
+max: 2
+# The writing-style guide's "fine alone but not in a cluster" list, which
+# was a hand check. Robust and seamless are left out: BenBalter.Buzzwords
+# flags them on every use.
+token: '(?i)\b(?:empower(?:s|ed|ing|ment)?|foster(?:s|ed|ing)?|facilitat(?:e|es|ed|ing)|comprehensive|harness(?:es|ed|ing)?|navigat(?:e|es|ed|ing)|crucial|actionable|showcas(?:e|es|ed|ing)|embark(?:s|ed|ing)?|reimagin(?:e|es|ed|ing)|vibrant|impactful|endeavou?rs?)\b'

@@ -114,6 +114,7 @@ the patterns that are near zero in Ben's pre-2023 posts. `ClippedNegation`,
 | `VagueIntensifiers` | suggestion | "highly effective", "incredibly valuable". |
 | `Vocabulary` | warning | Words AI overuses ("delve", "tapestry", "robust"). |
 | `WeakOpenings` | suggestion | Weak sentence openers. |
+| `WordCluster` | suggestion | Three or more words that are fine alone but not together (empower, foster, crucial, showcase) in one paragraph. |
 
 ## Development
 
