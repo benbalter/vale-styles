@@ -69,7 +69,9 @@ Calibrated against pre-AI posts on ben.balter.com, so they fire on AI tells
 rather than on Ben's deliberate voice. `DisguiseMetaphors`, `EmphaticItalics`,
 `FalseExclusivity`, `LabelAndExplain`, and `MicDrop` are curated subsets of
 [vale-ai-tells](https://github.com/tbhb/vale-ai-tells) rules (MIT), keeping only
-the patterns that are near zero in Ben's pre-2023 posts.
+the patterns that are near zero in Ben's pre-2023 posts. `ClippedNegation`,
+`ShadowBoxing`, and `ThePart` come from patterns in
+[humanizer](https://github.com/blader/humanizer) (MIT).
 
 | Rule | Level | Flags |
 | --- | --- | --- |
@@ -77,6 +79,7 @@ the patterns that are near zero in Ben's pre-2023 posts.
 | `Antithesis` | suggestion | "It's not X, it's Y" constructions. |
 | `Aphorisms` | suggestion | Formulaic aphorisms in place of a concrete claim. |
 | `ChatbotArtifacts` | error | Chatbot leftovers ("I hope this helps", "Certainly!"). |
+| `ClippedNegation` | suggestion | Clipped "not X" tails (", no guessing.", ", no babysitting."). |
 | `ConfidenceOpeners` | warning | Sentences that open by announcing they matter ("Notably,", "Importantly,", "Crucially,"). |
 | `DisguiseMetaphors` | warning | One thing "dressed up as" or "in a trench coat" as another. |
 | `DodgingIs` | warning | Fancy stand-ins for "is" or "has" ("serves as", "stands as", "boasts"). |
@@ -96,7 +99,9 @@ the patterns that are near zero in Ben's pre-2023 posts.
 | `Puffery` | warning | Importance puffery ("a pivotal moment", "plays a crucial role"). |
 | `RhetoricalQuestions` | suggestion | Self-answered setups ("So why does this matter?"). |
 | `SetupPhrases` | warning | "When it comes to", "In today's world". |
+| `ShadowBoxing` | suggestion | Defenses and rejected options nobody raised ("A tempting approach would be", "This is not to say"). |
 | `Signposts` | error | Signposts that announce a twist instead of delivering one. |
+| `ThePart` | suggestion | "The hard part is", "the part that matters": staging a point instead of naming it. |
 | `ThisConstructions` | error | "This ensures", "This allows" constructions. |
 | `TrailingAnalysis` | warning | Fake analysis in a trailing clause (", highlighting the team's commitment"). |
 | `Transitions` | warning | "Furthermore", "Moreover", "Additionally". |

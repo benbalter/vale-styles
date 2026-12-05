@@ -1,0 +1,11 @@
+extends: existence
+message: "'%s' is a clipped \"not X\" tail. Say what the reader gets instead."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/ClippedNegation.yml
+ignorecase: true
+level: suggestion
+nonword: true
+# From blader/humanizer (MIT) §1: "The options come from the selected item,
+# no guessing." Antithesis needs both halves, so it misses this short form.
+# Limited to the stock nouns; "no exceptions" and "no refunds" are real terms.
+tokens:
+  - ', no (?:guessing|guesswork|surprises|magic|fuss|hassle|friction|boilerplate|ceremony|babysitting|hand-holding|extra steps)[.!]'

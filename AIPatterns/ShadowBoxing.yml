@@ -1,0 +1,14 @@
+extends: existence
+message: "'%s' argues with an objection nobody raised. Cut the defense; if it holds a real claim, state the claim."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/ShadowBoxing.yml
+ignorecase: true
+level: suggestion
+# From blader/humanizer (MIT) §5: a defense or rejected option that appears
+# nowhere else, usually a leftover from an earlier draft. "Don't get me wrong"
+# and "I'm not saying" stay out: Ben used both well before ChatGPT.
+tokens:
+  - (?:a|the|one) tempting (?:approach|option|fix|solution) (?:would be|is)
+  - one might be tempted to
+  - (?:an|the) obvious (?:approach|option|fix|solution) would be
+  - it would be easy to just
+  - this (?:is not|isn['’]t) to say

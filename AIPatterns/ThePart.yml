@@ -1,0 +1,12 @@
+extends: existence
+message: "'%s' stages the point instead of making it. Name the thing, or state it directly."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/ThePart.yml
+ignorecase: true
+level: suggestion
+# From blader/humanizer (MIT) §4. "The part nobody mentions" lives in
+# FalseExclusivity. A literal part (one part of a multipart upload) never takes
+# these adjectives, so they keep the false positives down.
+tokens:
+  - the (?:hard|hardest|tricky|trickiest|interesting|fun|new|slow|annoying|real|important|surprising|scary|clever) part (?:is|was|here is)
+  - the part (?:that )?(?:matters|mattered)
+  - the part (?:worth|that['’]s worth) \w+ing

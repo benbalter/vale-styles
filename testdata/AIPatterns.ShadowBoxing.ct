@@ -1,0 +1,8 @@
+$ cdf ${REPO}/fixtures/AIPatterns.ShadowBoxing
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:1:AIPatterns.ShadowBoxing:'A tempting approach would be' argues with an objection nobody raised. Cut the defense; if it holds a real claim, state the claim.
+test.md:5:1:AIPatterns.ShadowBoxing:'One might be tempted to' argues with an objection nobody raised. Cut the defense; if it holds a real claim, state the claim.
+test.md:7:1:AIPatterns.ShadowBoxing:'The obvious fix would be' argues with an objection nobody raised. Cut the defense; if it holds a real claim, state the claim.
+test.md:9:1:AIPatterns.ShadowBoxing:'It would be easy to just' argues with an objection nobody raised. Cut the defense; if it holds a real claim, state the claim.
+test.md:11:1:AIPatterns.ShadowBoxing:'This is not to say' argues with an objection nobody raised. Cut the defense; if it holds a real claim, state the claim.
+test.md:23:1:AIPatterns.ShadowBoxing:'This isn’t to say' argues with an objection nobody raised. Cut the defense; if it holds a real claim, state the claim.

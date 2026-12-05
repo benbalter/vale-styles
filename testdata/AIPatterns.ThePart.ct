@@ -1,0 +1,6 @@
+$ cdf ${REPO}/fixtures/AIPatterns.ThePart
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:1:AIPatterns.ThePart:'The hard part is' stages the point instead of making it. Name the thing, or state it directly.
+test.md:5:1:AIPatterns.ThePart:'The interesting part was' stages the point instead of making it. Name the thing, or state it directly.
+test.md:7:20:AIPatterns.ThePart:'the part that matters' stages the point instead of making it. Name the thing, or state it directly.
+test.md:17:13:AIPatterns.ThePart:'the part that’s worth sharing' stages the point instead of making it. Name the thing, or state it directly.
