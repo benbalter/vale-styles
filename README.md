@@ -11,7 +11,7 @@ Add the package to your `.vale.ini` and enable the style:
 
 ```ini
 StylesPath = .github/styles
-Packages = https://github.com/benbalter/vale-styles/releases/download/v0.0.9/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.9/AIPatterns.zip
+Packages = https://github.com/benbalter/vale-styles/releases/download/v0.0.10/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.10/AIPatterns.zip
 
 [*.md]
 BasedOnStyles = BenBalter, AIPatterns
@@ -31,8 +31,13 @@ sentence-opening "So" or "But") or duplicate a curated `BenBalter` rule
 (`write-good.Cliches`, `proselint.CorporateSpeak`), so each repo doesn't keep
 its own copy of that list. See [`BenBalterConfig/.vale.ini`](BenBalterConfig/.vale.ini).
 
+Pin write-good and proselint by release URL too. A bare package name means
+"latest at the next sync," and the latest release can depend on the Vale
+version, so CI and a laptop running different Vale releases end up enforcing
+different rules.
+
 ```ini
-Packages = write-good, proselint, https://github.com/benbalter/vale-styles/releases/download/v0.0.9/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.9/AIPatterns.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.9/BenBalterConfig.zip
+Packages = https://github.com/vale-cli/write-good/releases/download/v0.5.1/write-good.zip, https://github.com/vale-cli/proselint/releases/download/v0.4.0/proselint.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.10/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.10/AIPatterns.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.10/BenBalterConfig.zip
 ```
 
 Vale reads it before your own `.vale.ini`, so you can still turn any of those
