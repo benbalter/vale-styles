@@ -52,6 +52,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 
 | Rule | Level | Flags |
 | --- | --- | --- |
+| `Acronyms` | warning | Acronyms with no expansion in the file ("ROI" with no "return on investment (ROI)"). Common ones like URL and API pass, and a project's Vale vocabulary adds its own. |
 | `AltText` | warning | Images with no alt text (`![](…)`). |
 | `Assumptive` | warning | Reader-condescending throat-clearing ("simply", "of course", "needless to say"). |
 | `AvoidJargon` | warning | Jargon with a plainer substitute. |

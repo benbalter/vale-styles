@@ -1,0 +1,6 @@
+$ cdf ${REPO}/fixtures/BenBalter.Acronyms
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:14:BenBalter.Acronyms:'OKR' isn't defined. Spell it out the first time, like 'return on investment (ROI)', or add it to your Vale vocabulary if every reader knows it.
+test.md:5:5:BenBalter.Acronyms:'SLA' isn't defined. Spell it out the first time, like 'return on investment (ROI)', or add it to your Vale vocabulary if every reader knows it.
+test.md:7:5:BenBalter.Acronyms:'FOIA' isn't defined. Spell it out the first time, like 'return on investment (ROI)', or add it to your Vale vocabulary if every reader knows it.
+test.md:31:4:BenBalter.Acronyms:'NOT' isn't defined. Spell it out the first time, like 'return on investment (ROI)', or add it to your Vale vocabulary if every reader knows it.

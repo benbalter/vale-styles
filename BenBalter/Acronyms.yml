@@ -1,0 +1,132 @@
+extends: conditional
+message: "'%s' isn't defined. Spell it out the first time, like 'return on investment (ROI)', or add it to your Vale vocabulary if every reader knows it."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/Acronyms.yml
+level: warning
+scope: text
+ignorecase: false
+# An acronym needs its expansion somewhere in the same file, either order:
+# "return on investment (ROI)" or "ROI (return on investment)". "PRs" counts
+# as "PR". Vale checks that a definition exists, not that it comes first.
+first: '\b[A-Z]{2,5}(?=(?:s|[''’]s)?\b)'
+second: '(?:(?:\b[A-Za-z][\w''’-]*[- ]){1,8}\((?<a>[A-Z]{2,5})s?\))|(?:\b(?<a>[A-Z]{2,5})s? \([A-Za-z][\w''’-]*(?:[- ][\w''’-]+){0,8}\))'
+# Acronyms every reader knows, from the blog glossary's "assumed to know"
+# list and the most common bare acronyms in Ben's posts. Anything narrower
+# (PR, CI, OKR) belongs in the consumer's own vocabulary: Vale adds a
+# project's accept.txt to these exceptions.
+exceptions:
+  # Web and computing
+  - AI
+  - API
+  - CLI
+  - CPU
+  - CSS
+  - CSV
+  - DNS
+  - FAQ
+  - FTP
+  - GIF
+  - GPS
+  - GPU
+  - HTML
+  - HTTP
+  - HTTPS
+  - IDE
+  - IP
+  - JPEG
+  - JSON
+  - LCD
+  - LED
+  - OS
+  - PC
+  - PDF
+  - PNG
+  - QR
+  - RAM
+  - REST
+  - SDK
+  - SMS
+  - SQL
+  - SSH
+  - SSL
+  - SVG
+  - TLS
+  - UI
+  - URI
+  - URL
+  - USB
+  - UX
+  - VPN
+  - WWW
+  - XML
+  - YAML
+  - GB
+  - KB
+  - MB
+  - TB
+  # HTTP verbs and placeholders written in capitals
+  - GET
+  - POST
+  - PUT
+  - PATCH
+  - DELETE
+  - TODO
+  - YYYY
+  - MM
+  - DD
+  - CTRL
+  # Work shorthand
+  - CEO
+  - CFO
+  - CTO
+  - HR
+  - IT
+  - VP
+  - SVP
+  - MVP
+  - DM
+  - EOD
+  - IRL
+  - WFH
+  - FYI
+  - ASAP
+  - DIY
+  - OK
+  - TL
+  - DR
+  # Places, organizations, and things known by their initials
+  - US
+  - USA
+  - UK
+  - EU
+  - DC
+  - NY
+  - NASA
+  - FBI
+  - CIA
+  - IRS
+  - IBM
+  - HP
+  - BMW
+  - CNN
+  - NBC
+  - NFL
+  - MIT
+  - ISO
+  - ISBN
+  - DNA
+  - TV
+  - CD
+  - DVD
+  - AM
+  - PM
+  - RGB
+  # Roman numerals
+  - II
+  - III
+  - IV
+  - VI
+  - VII
+  - VIII
+  - IX
+  - XI
+  - XII
