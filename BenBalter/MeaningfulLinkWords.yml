@@ -5,4 +5,6 @@ level: warning
 scope: raw
 ignorecase: true
 raw:
-  - '\[(?:click here|here|this page)\]\('
+  # "link", "more", "read more", and "learn more" are markdownlint MD059's
+  # defaults; none appears as link text in Ben's posts.
+  - '\[(?:click here|here|this page|link|more|read more|learn more)\]\('

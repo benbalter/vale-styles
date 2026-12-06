@@ -52,6 +52,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 
 | Rule | Level | Flags |
 | --- | --- | --- |
+| `AltText` | warning | Images with no alt text (`![](…)`). |
 | `Assumptive` | warning | Reader-condescending throat-clearing ("simply", "of course", "needless to say"). |
 | `AvoidJargon` | warning | Jargon with a plainer substitute. |
 | `BoldHeadings` | warning | A short bold line standing in for a heading, which screen readers can't navigate to. |
@@ -63,7 +64,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | `DashStandIns` | warning | A double hyphen or spaced hyphen (" -- ", " - ") standing in for a dash. |
 | `FillerWords` | warning | Filler that adds no meaning. |
 | `HyphenatedAdverbs` | warning | Unneeded hyphens after `-ly` adverbs. |
-| `MeaningfulLinkWords` | warning | Non-descriptive link text ("click here", "this"). |
+| `MeaningfulLinkWords` | warning | Non-descriptive link text ("click here", "here", "read more"). |
 | `NumericDates` | suggestion | All-numeric dates ("6/5/2026") that read differently across regions. |
 | `OpenSource` | warning | Hyphenated "open-source", which stays two words even before a noun. |
 | `OxfordComma` | warning | Missing serial comma in lists of three or more. |

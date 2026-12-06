@@ -1,0 +1,9 @@
+extends: existence
+message: "'%s' is an image with no alt text. Describe what it shows, so screen readers have something to read."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/AltText.yml
+level: warning
+scope: raw
+# markdownlint MD045, for repositories that run Vale without markdownlint.
+# Covers inline and reference images. No empty alt text in Ben's posts.
+raw:
+  - '!\[[ \t]*\][(\[]'

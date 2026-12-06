@@ -3,3 +3,7 @@ $ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
 test.md:3:14:BenBalter.MeaningfulLinkWords:Improve SEO and accessibility by rewriting "[click here](" in the link text.
 test.md:5:15:BenBalter.MeaningfulLinkWords:Improve SEO and accessibility by rewriting "[here](" in the link text.
 test.md:7:1:BenBalter.MeaningfulLinkWords:Improve SEO and accessibility by rewriting "[This page](" in the link text.
+test.md:9:21:BenBalter.MeaningfulLinkWords:Improve SEO and accessibility by rewriting "[link](" in the link text.
+test.md:11:17:BenBalter.MeaningfulLinkWords:Improve SEO and accessibility by rewriting "[Read more](" in the link text.
+test.md:13:1:BenBalter.MeaningfulLinkWords:Improve SEO and accessibility by rewriting "[Learn more](" in the link text.
+test.md:13:58:BenBalter.MeaningfulLinkWords:Improve SEO and accessibility by rewriting "[more](" in the link text.
