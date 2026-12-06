@@ -108,6 +108,30 @@ Leads wear many hats and bring experience to the table, no knee-jerk calls.
 
 We hit a home run and a slam dunk.
 
+Follow best practices; one best practice is enough.
+
+It's mission-critical, and the bottom line is we do more with less.
+
+Earn a seat at the table, count the moving parts, and kick the tires.
+
+We built it from the ground up on bleeding-edge tools.
+
+They'll take the hint. Tests are table stakes, and it's a piece of cake.
+
+No one-size-fits-all plan; the next task is on deck.
+
+Loop in security, or loop them in later.
+
+We hashed out the details and got it out the door.
+
+The value proposition: sweep things under the rug and find the silver lining.
+
+Don't rubber-stamp it; raise the bar.
+
+It's a long shot. Get the lay of the land before the game of telephone starts.
+
+The front-runner said the old data is fair game.
+
 ## Leave alone
 
 The circle of trust is back.
@@ -131,3 +155,11 @@ Let’s touch base on Friday.
 The radar team tracks weather.
 
 The band played in a cricket field.
+
+I felt out of the loop in front of my peers.
+
+Write the bottom line up front. Layoffs hurt the bottom line.
+
+Query by ZIP code, double-click a word, or compile an underscore template.
+
+He plays tee-ball on Saturdays.

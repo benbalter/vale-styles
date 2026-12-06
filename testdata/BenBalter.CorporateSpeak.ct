@@ -116,4 +116,33 @@ test.md:107:26:BenBalter.CorporateSpeak:'bring experience to the table' is corpo
 test.md:107:60:BenBalter.CorporateSpeak:'knee-jerk' is corporate speak.
 test.md:109:10:BenBalter.CorporateSpeak:'home run' is corporate speak.
 test.md:109:25:BenBalter.CorporateSpeak:'slam dunk' is corporate speak.
-test.md:129:7:BenBalter.CorporateSpeak:'touch base' is corporate speak.
+test.md:111:8:BenBalter.CorporateSpeak:'best practices' is corporate speak.
+test.md:111:28:BenBalter.CorporateSpeak:'best practice' is corporate speak.
+test.md:113:6:BenBalter.CorporateSpeak:'mission-critical' is corporate speak.
+test.md:113:32:BenBalter.CorporateSpeak:'bottom line' is corporate speak.
+test.md:113:50:BenBalter.CorporateSpeak:'do more with less' is corporate speak.
+test.md:115:8:BenBalter.CorporateSpeak:'seat at the table' is corporate speak.
+test.md:115:37:BenBalter.CorporateSpeak:'moving parts' is corporate speak.
+test.md:115:55:BenBalter.CorporateSpeak:'kick the tires' is corporate speak.
+test.md:117:13:BenBalter.CorporateSpeak:'from the ground up' is corporate speak.
+test.md:117:35:BenBalter.CorporateSpeak:'bleeding-edge' is corporate speak.
+test.md:119:9:BenBalter.CorporateSpeak:'take the hint' is corporate speak.
+test.md:119:34:BenBalter.CorporateSpeak:'table stakes' is corporate speak.
+test.md:119:59:BenBalter.CorporateSpeak:'piece of cake' is corporate speak.
+test.md:121:4:BenBalter.CorporateSpeak:'one-size-fits-all' is corporate speak.
+test.md:121:45:BenBalter.CorporateSpeak:'on deck' is corporate speak.
+test.md:123:1:BenBalter.CorporateSpeak:'Loop in' is corporate speak.
+test.md:123:22:BenBalter.CorporateSpeak:'loop them in' is corporate speak.
+test.md:125:4:BenBalter.CorporateSpeak:'hashed out' is corporate speak.
+test.md:125:31:BenBalter.CorporateSpeak:'got it out the door' is corporate speak.
+test.md:127:5:BenBalter.CorporateSpeak:'value proposition' is corporate speak.
+test.md:127:24:BenBalter.CorporateSpeak:'sweep things under the rug' is corporate speak.
+test.md:127:64:BenBalter.CorporateSpeak:'silver lining' is corporate speak.
+test.md:129:7:BenBalter.CorporateSpeak:'rubber-stamp' is corporate speak.
+test.md:129:24:BenBalter.CorporateSpeak:'raise the bar' is corporate speak.
+test.md:131:8:BenBalter.CorporateSpeak:'long shot' is corporate speak.
+test.md:131:27:BenBalter.CorporateSpeak:'lay of the land' is corporate speak.
+test.md:131:54:BenBalter.CorporateSpeak:'game of telephone' is corporate speak.
+test.md:133:5:BenBalter.CorporateSpeak:'front-runner' is corporate speak.
+test.md:133:39:BenBalter.CorporateSpeak:'fair game' is corporate speak.
+test.md:153:7:BenBalter.CorporateSpeak:'touch base' is corporate speak.

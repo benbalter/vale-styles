@@ -68,9 +68,7 @@ tokens:
   - pain points?
   - game plans?
   - double-edged swords?
-  # Idioms and clichés from the book's own textlint rules, kept only where they
-  # never appear in Ben's posts ("best practices", "bottom line", and "seat
-  # at the table" do, so they stay out).
+  # Idioms and clichés from the book's own textlint rules.
   - curveball
   - right off the bat
   - three strikes
@@ -140,3 +138,34 @@ tokens:
   - 'wear(?:s|ing)? many hats'
   - 'bring(?:s|ing)? (?:\w+ )?to the table'
   - 'knee[- ]jerk'
+  # More from the book's list. Ben's older posts used these until they were
+  # edited to match. "bottom line" flags only the idiom ("the bottom line is"),
+  # not the profit sense. "evangelist" stays out, and so do the book's literal
+  # senses ("zip code", "underscore", "double-click", "tee-ball").
+  - best practices?
+  - mission[- ]critical
+  - 'do(?:es|ing)? more with less'
+  - 'bottom line(?= is\b|:)'
+  - seat at the table
+  - moving parts
+  - 'kick(?:s|ed|ing)? the tires'
+  - from the ground up
+  - 'bleeding[- ]edge'
+  - 'take the hint'
+  - table stakes
+  - piece of cake
+  - 'one[- ]size[- ]fits[- ]all'
+  - on deck
+  - 'loop(?:s|ed|ing)? (?:(?:you|them|us|him|her|me) )?in\b(?! front)'
+  - 'hash(?:es|ed|ing)? (?:it |this |that |things |them )?out'
+  - '(?:get|gets|got|getting) (?:it |a \w+ )?out the door'
+  - value propositions?
+  - 'sweep(?:s|ing)? (?:it |things? )?under the rug'
+  - silver linings?
+  - 'rubber[- ]stamp(?:s|ed|ing)?'
+  - raise the bar
+  - long shot
+  - lay of the land
+  - game of telephone
+  - 'front[- ]runners?'
+  - fair game

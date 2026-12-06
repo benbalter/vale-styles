@@ -36,6 +36,8 @@ The warnings fell on deaf ears.
 
 We're hiring a JavaScript ninja, a rockstar, a guru, a superstar, a badass.
 
+The tone-deaf email went out anyway.
+
 ## Leave alone
 
 Add the host to the allowlist.

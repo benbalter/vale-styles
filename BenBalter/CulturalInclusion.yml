@@ -28,7 +28,7 @@ swap:
   # Ablist and hiring-ad terms, from alex (retext-equality, MIT) and Joblint
   # (MIT). Each has zero or one hit in Ben's posts. His plain and technical
   # senses stay out: "dumb" ("dumb core, smart edge"), "hero", the verb
-  # "retard", "lame duck", "nuts and bolts", and "tone-deaf" (two posts).
+  # "retard", "lame duck", and "nuts and bolts".
   crazy: wild, surprising
   insanely: remarkably
   insane: wild, unbelievable
@@ -42,6 +42,7 @@ swap:
   maniacs?: fanatic, enthusiast
   lunatic: fanatic
   psycho: erratic
+  'tone[- ]deaf': insensitive, out of touch
   # Cliches owns "keep it simple, stupid".
   '(?<!simple, )stupid': foolish, silly
   '(?<=\b(?:is|are|go|goes|went|gone|me|you|them) )nuts\b': unreasonable, frustrated

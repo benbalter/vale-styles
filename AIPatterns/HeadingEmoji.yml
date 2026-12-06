@@ -4,7 +4,7 @@ link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/HeadingEmoji
 level: suggestion
 scope: heading
 nonword: true
-# A suggestion, not a warning: Ben's 2023-01 extended-leave template uses emoji
-# headings on purpose, as scannable section markers.
+# A suggestion, not a warning: an emoji can earn its place as a scannable
+# marker in a template, so it's a judgment call.
 tokens:
   - '[🌀-🫿☀-➿]'

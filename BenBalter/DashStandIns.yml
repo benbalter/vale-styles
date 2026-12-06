@@ -6,9 +6,9 @@ nonword: true
 # The stand-ins people reach for once AIPatterns.EmDash flags '—': a double
 # hyphen, or a hyphen with a space on each side. Hyphenated words and CLI
 # flags don't match. House style, not an AI tell: Ben's posts before 2022-12
-# use it (0.24 per 1,000 words, all "Label - description" lists and one
-# figure caption) and later ones don't, so it lives here rather than in
-# AIPatterns.
+# used it (0.24 per 1,000 words, all "Label - description" lists and one
+# figure caption, since edited) and later ones don't, so it lives here
+# rather than in AIPatterns.
 tokens:
   - '(?<=\w) --? (?=\w)'
   - '(?<=\w)--(?=\w)'
