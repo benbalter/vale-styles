@@ -36,4 +36,6 @@ test.md:41:6:BenBalter.CorporateSpeak:'solutioning' is corporate speak.
 test.md:41:29:BenBalter.CorporateSpeak:'turnkey' is corporate speak.
 test.md:43:6:BenBalter.CorporateSpeak:'doubled down' is corporate speak.
 test.md:43:22:BenBalter.CorporateSpeak:'actionable insights' is corporate speak.
-test.md:61:7:BenBalter.CorporateSpeak:'touch base' is corporate speak.
+test.md:45:8:BenBalter.CorporateSpeak:'no-brainer' is corporate speak.
+test.md:45:29:BenBalter.CorporateSpeak:'drill down' is corporate speak.
+test.md:65:7:BenBalter.CorporateSpeak:'touch base' is corporate speak.

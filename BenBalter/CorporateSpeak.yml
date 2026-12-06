@@ -16,7 +16,7 @@ tokens:
   - it['’]s on my radar
   - ping me
   - i don['’]t have the bandwidth
-  - no brainer
+  - no[- ]brainer
   - par for the course
   - bang for your buck
   - move the goal post
@@ -25,7 +25,7 @@ tokens:
   - circl(?:e|ed|ing) back
   - all hands on deck
   - take this offline
-  - drill-down
+  - drill(?:s|ed|ing)?[- ]down
   - elephant in the room
   - on my plate
   - move the needle

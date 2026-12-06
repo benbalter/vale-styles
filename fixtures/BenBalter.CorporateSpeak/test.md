@@ -42,6 +42,8 @@ Stop solutioning; we want a turnkey answer.
 
 They doubled down on actionable insights.
 
+It's a no-brainer, so let's drill down into the numbers.
+
 ## Leave alone
 
 The circle of trust is back.
@@ -51,6 +53,8 @@ The network has plenty of bandwidth.
 The meeting ran to the end of the week.
 
 Double-click on the icon to open it.
+
+The drill bit went down into the wall.
 
 The swimmer stayed in the lane by the wall.
 
