@@ -37,3 +37,31 @@ tokens:
   - out of left field
   - step up to the plate
   - a slam dunk
+  - boil(?:s|ed|ing)? the ocean
+  - open(?:s|ed|ing)? the kimono
+  - peel(?:s|ed|ing)? back the onion
+  - run(?:s|ning)? (?:it|this|that) up the flagpole
+  - double[- ]click(?:ing)? (?:on|into) (?:that|this) (?:point|idea|topic|question)
+  - level[- ]set(?:ting)?
+  - net-net
+  - blue[- ]sky thinking
+  - in the weeds
+  - \d{2},000[- ]foot (?:view|level)
+  - skin in the game
+  - ducks in a row
+  - boots on the ground
+  - (?:throw|throws|threw|thrown|throwing) (?:it |them |things |code )?over the wall
+  - hard stop
+  - heavy lift
+  - lift and shift
+  - (?:drink|drinks|drank|drinking) from (?:a|the) fire ?hose
+  - tiger teams?
+  - stay(?:s|ing)? in (?:my|your|our|their|his|her) (?:swim ?)?lanes?
+  - circl(?:e|ed|ing) the wagons
+  - wheelhouse
+  - mindshare
+  - rightsiz(?:e|ed|es|ing)
+  - solutioning
+  - turnkey
+  - doubl(?:e|ed|es|ing) down
+  - actionable insights?

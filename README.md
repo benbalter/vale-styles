@@ -57,7 +57,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | `Buzzwords` | warning | Corporate buzzwords ("leverage", "synergy", "robust", "holistic") with concrete replacements. |
 | `But` | warning | Paragraphs that open with "but". |
 | `Cliches` | warning | Clichés ("back to the drawing board", "think outside the box"). |
-| `CorporateSpeak` | warning | Corporate-speak and idioms that don't translate ("circle back", "drop the ball", "move the needle"). |
+| `CorporateSpeak` | warning | Corporate-speak and idioms that don't translate ("circle back", "drop the ball", "boil the ocean"). |
 | `CulturalInclusion` | warning | Non-inclusive language, with inclusive alternatives. |
 | `FillerWords` | warning | Filler that adds no meaning. |
 | `HyphenatedAdverbs` | warning | Unneeded hyphens after `-ly` adverbs. |
