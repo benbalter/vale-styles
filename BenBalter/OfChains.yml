@@ -1,0 +1,16 @@
+extends: sequence
+message: "A chain of 'of' phrases. Turn a noun back into a verb (\"optimizing onboarding\")."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/OfChains.yml
+level: suggestion
+# Prepositional chains, matched by part of speech: a noun, "of", a
+# determiner and noun, then "of" and another noun. Ben's older legal prose
+# has them (0.09 per 1,000 words before 2022-12, none since).
+tokens:
+  - tag: NN|NNS
+  - pattern: of
+  - tag: DT
+    skip: 1
+  - tag: NN|NNS
+  - pattern: of
+  - tag: NN|NNS|VBG
+    skip: 1

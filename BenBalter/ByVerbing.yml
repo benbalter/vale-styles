@@ -1,0 +1,10 @@
+extends: existence
+message: "'%s' credits the method instead of the people. Say who does what."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/ByVerbing.yml
+level: suggestion
+# The writing-style guide's anthropomorphic "By [verb]ing, teams can" opener.
+# Rare in Ben's posts (0.02 per 1,000 words before 2022-12, none since), so
+# it's a house-style suggestion; it can't tell when the subject is people.
+scope: sentence
+tokens:
+  - '^By \w+ing\b[^,]{0,60}, (?:\w+ ){0,3}(?:can|will|ensures?|enables?|allows?)\b'

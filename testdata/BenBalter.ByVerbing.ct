@@ -1,0 +1,5 @@
+$ cdf ${REPO}/fixtures/BenBalter.ByVerbing
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:1:BenBalter.ByVerbing:'By automating the release, the workflow ensures' credits the method instead of the people. Say who does what.
+test.md:5:1:BenBalter.ByVerbing:'By adopting async rituals, teams can' credits the method instead of the people. Say who does what.
+test.md:17:1:BenBalter.ByVerbing:'By treating documents as a custom post type, users can' credits the method instead of the people. Say who does what.

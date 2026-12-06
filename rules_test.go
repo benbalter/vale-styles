@@ -22,9 +22,22 @@ type rule struct {
 	Level      string            `yaml:"level"`
 	Link       string            `yaml:"link"`
 	IgnoreCase bool              `yaml:"ignorecase"`
-	Tokens     []string          `yaml:"tokens"`
+	Tokens     stringTokens      `yaml:"tokens"`
 	Raw        []string          `yaml:"raw"`
 	Swap       map[string]string `yaml:"swap"`
+}
+
+// stringTokens keeps a rule's string tokens and skips a sequence rule's
+// token maps, which hold part-of-speech tags rather than phrases.
+type stringTokens []string
+
+func (s *stringTokens) UnmarshalYAML(n *yaml.Node) error {
+	for _, c := range n.Content {
+		if c.Kind == yaml.ScalarNode {
+			*s = append(*s, c.Value)
+		}
+	}
+	return nil
 }
 
 func loadRules(t *testing.T) []rule {

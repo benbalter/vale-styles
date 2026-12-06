@@ -58,6 +58,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | `AvoidJargon` | warning | Jargon with a plainer substitute. |
 | `BoldHeadings` | warning | A short bold line standing in for a heading, which screen readers can't navigate to. |
 | `Buzzwords` | warning | Corporate buzzwords ("leverage", "synergy", "robust", "holistic") with concrete replacements. |
+| `ByVerbing` | suggestion | "By doing X, teams can" openers that credit the method instead of the people. |
 | `But` | warning | Paragraphs that open with "but". |
 | `Cliches` | warning | Clichés ("back to the drawing board", "think outside the box"). |
 | `CorporateSpeak` | warning | Corporate-speak and idioms that don't translate ("circle back", "drop the ball", "boil the ocean"). |
@@ -68,6 +69,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | `HyphenatedAdverbs` | warning | Unneeded hyphens after `-ly` adverbs. |
 | `MeaningfulLinkWords` | warning | Non-descriptive link text ("click here", "here", "read more"). |
 | `NumericDates` | suggestion | All-numeric dates ("6/5/2026") that read differently across regions. |
+| `OfChains` | suggestion | Chains of "of" phrases ("the optimization of the process of onboarding"). |
 | `OpenSource` | warning | Hyphenated "open-source", which stays two words even before a noun. |
 | `OxfordComma` | warning | Missing serial comma in lists of three or more. |
 | `Redundancy` | suggestion | Wordy phrases with a shorter form ("in order to", "the vast majority of"). |
