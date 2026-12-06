@@ -1,6 +1,6 @@
 # Vale styles
 
-Personal prose style checks for [Vale](https://vale.sh) — the house rules behind
+Personal prose style checks for [Vale](https://vale.sh): the house rules behind
 [ben.balter.com](https://ben.balter.com) and the book *Open and Async*. They
 catch buzzwords, clichés, corporate-speak, and other tells so the writing stays
 plain and direct.
@@ -23,13 +23,13 @@ both.
 
 ### Shared config
 
-If you also load [write-good](https://github.com/errata-ai/write-good) or
-[proselint](https://github.com/errata-ai/proselint), add
+If you also load [write-good](https://github.com/vale-cli/write-good) or
+[proselint](https://github.com/vale-cli/proselint), add
 `BenBalterConfig.zip` after them in `Packages`. It turns off the rules that
-flag deliberate voice choices (`write-good.Passive`, `write-good.E-Prime`, a
-sentence-opening "So" or "But") or duplicate a curated `BenBalter` rule
-(`write-good.Cliches`, `proselint.CorporateSpeak`), so each repo doesn't keep
-its own copy of that list. See [`BenBalterConfig/.vale.ini`](BenBalterConfig/.vale.ini).
+flag deliberate voice choices, duplicate or contradict a `BenBalter` rule, or
+assume curly quotes in Markdown source, and it drops rules with known false
+positives to warning. [`BenBalterConfig/.vale.ini`](BenBalterConfig/.vale.ini)
+lists each one with its reason, so each repo doesn't keep its own copy.
 
 Pin write-good and proselint by release URL too. A bare package name means
 "latest at the next sync," and the latest release can depend on the Vale
@@ -45,7 +45,8 @@ rules back on (on Vale 3.25 or newer; Vale 3.14 ignores a consumer's `= YES`
 for a rule a package turned off). It doesn't load styles itself.
 
 Then `vale sync` to download it and `vale <files>` to lint. Override any rule's
-severity (or turn it off) in your own `.vale.ini` — e.g. `BenBalter.Buzzwords = error`.
+severity (or turn it off) in your own `.vale.ini`. For example,
+`BenBalter.Buzzwords = error` makes buzzwords block.
 
 ## Rules
 
@@ -138,11 +139,12 @@ CI runs both on every push and pull request.
 
 ## Releasing
 
-Push a tag — the [release workflow](.github/workflows/release.yml) builds
-`BenBalter.zip` and attaches it to the release:
+Push a tag. The [release workflow](.github/workflows/release.yml) runs CI, then
+builds `BenBalter.zip`, `AIPatterns.zip`, and `BenBalterConfig.zip` and
+attaches them to the release:
 
 ```sh
-git tag v0.0.4
+git tag -m v0.0.4 v0.0.4
 git push origin v0.0.4
 ```
 

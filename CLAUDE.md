@@ -18,7 +18,7 @@ Before adding or broadening a rule, run [`script/calibrate`](script/calibrate) (
 
 ## Releasing
 
-Pushing a `v*` tag runs [`release.yml`](.github/workflows/release.yml), which zips `BenBalter/` and `AIPatterns/` and publishes the release. Consumers only get changes when they bump the version in their `Packages` URL. Tag only after the owner's explicit go-ahead, and bump the version in the README's usage example in the same change. Push branches with `--no-follow-tags`.
+Pushing a `v*` tag runs [`release.yml`](.github/workflows/release.yml), which runs CI, then zips `BenBalter/`, `AIPatterns/`, and `BenBalterConfig/` and publishes the release. Consumers only get changes when they bump the version in their `Packages` URL. Tag only after the owner's explicit go-ahead, and bump the version in the README's usage example in the same change. Push branches with `--no-follow-tags`.
 
 ## Gotchas
 
