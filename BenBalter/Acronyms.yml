@@ -59,6 +59,15 @@ exceptions:
   - WWW
   - XML
   - YAML
+  - DOCX
+  - DOM
+  - DPI
+  - GNU
+  - ID
+  - SHA
+  - VS
+  - WAV
+  - ZIP
   - GB
   - KB
   - MB
@@ -111,6 +120,7 @@ exceptions:
   - NBC
   - NFL
   - MIT
+  - LLC
   - ISO
   - ISBN
   - DNA
