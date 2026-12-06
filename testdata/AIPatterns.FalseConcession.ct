@@ -1,0 +1,5 @@
+$ cdf ${REPO}/fixtures/AIPatterns.FalseConcession
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:1:AIPatterns.FalseConcession:'While the new API is faster, adoption remains a challenge' concedes a point just to raise a vague problem. Name the actual problem, or pick a side.
+test.md:5:1:AIPatterns.FalseConcession:'Although the docs improved, discoverability is still a problem' concedes a point just to raise a vague problem. Name the actual problem, or pick a side.
+test.md:7:1:AIPatterns.FalseConcession:'Though the model is impressive, cost remains an open question' concedes a point just to raise a vague problem. Name the actual problem, or pick a side.

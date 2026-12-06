@@ -1,0 +1,8 @@
+extends: existence
+message: "'%s' concedes a point just to raise a vague problem. Name the actual problem, or pick a side."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/FalseConcession.yml
+level: suggestion
+# Case-sensitive and anchored to a sentence start, so "while" the noun ("it
+# took a while to ship, and the backlog remains a problem") stays quiet.
+tokens:
+  - '(?:^|(?<=[.!?]\s))(?:While|Although|Though) [^.,;]{3,80}, [^.;]{0,80}?(?:remains?|is still|are still) an? (?:challenge|concern|hurdle|open question|problem)'

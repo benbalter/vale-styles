@@ -54,11 +54,13 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | --- | --- | --- |
 | `Assumptive` | warning | Reader-condescending throat-clearing ("simply", "of course", "needless to say"). |
 | `AvoidJargon` | warning | Jargon with a plainer substitute. |
+| `BoldHeadings` | warning | A short bold line standing in for a heading, which screen readers can't navigate to. |
 | `Buzzwords` | warning | Corporate buzzwords ("leverage", "synergy", "robust", "holistic") with concrete replacements. |
 | `But` | warning | Paragraphs that open with "but". |
 | `Cliches` | warning | Clichés ("back to the drawing board", "think outside the box"). |
 | `CorporateSpeak` | warning | Corporate-speak and idioms that don't translate ("circle back", "drop the ball", "boil the ocean"). |
 | `CulturalInclusion` | warning | Non-inclusive language, with inclusive alternatives. |
+| `DashStandIns` | warning | A double hyphen or spaced hyphen (" -- ", " - ") standing in for a dash. |
 | `FillerWords` | warning | Filler that adds no meaning. |
 | `HyphenatedAdverbs` | warning | Unneeded hyphens after `-ly` adverbs. |
 | `MeaningfulLinkWords` | warning | Non-descriptive link text ("click here", "this"). |
@@ -87,15 +89,17 @@ the patterns that are near zero in Ben's pre-2023 posts. `ClippedNegation`,
 | `Aphorisms` | suggestion | Formulaic aphorisms in place of a concrete claim. |
 | `ChatbotArtifacts` | error | Chatbot leftovers ("I hope this helps", "Certainly!"). |
 | `ClippedNegation` | suggestion | Clipped "not X" tails (", no guessing.", ", no babysitting."). |
-| `ConfidenceOpeners` | warning | Sentences that open by announcing they matter ("Notably,", "Importantly,", "Crucially,"). |
+| `ConfidenceOpeners` | warning | Sentences that open by announcing they matter ("Notably,", "Importantly,", "The truth is"). |
 | `DisguiseMetaphors` | warning | One thing "dressed up as" or "in a trench coat" as another. |
 | `DodgingIs` | warning | Fancy stand-ins for "is" or "has" ("serves as", "stands as", "boasts"). |
 | `EmDash` | warning | Em dashes. En dashes for ranges are fine. |
 | `EmDashDensity` | suggestion | Three or more em dashes in one paragraph, for consumers that turn `EmDash` off. |
 | `EmphaticItalics` | suggestion | Italicized common words (*is*, *and*, *actually*) doing the sentence's work. |
 | `FalseExclusivity` | warning | Insider-knowledge claims ("what nobody tells you", "the hidden cost"). |
+| `FalseConcession` | suggestion | Concessions that only set up a vague problem ("While X is impressive, Y remains a challenge"). |
 | `Fingerprints` | error | Generation fingerprints ("as an AI language model", leaked citation markup). |
 | `Flourishes` | warning | Dramatic flourishes ("Buckle up", "Let that sink in"). |
+| `HeadingEmoji` | suggestion | Emoji decorating a heading. |
 | `LabelAndExplain` | warning | "The catch: ..." label-and-colon reveals. |
 | `LabelRun` | suggestion | Three or more "Label: detail" setups in one paragraph, the colon pileup from swapping out em dashes. |
 | `MetaCommentary` | error | "Let's dive into", "Let's explore". |

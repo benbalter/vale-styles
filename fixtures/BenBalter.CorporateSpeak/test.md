@@ -44,6 +44,10 @@ They doubled down on actionable insights.
 
 It's a no-brainer, so let's drill down into the numbers.
 
+Onboarding is our biggest pain point, so what's the game plan?
+
+Automation is a double-edged sword.
+
 ## Leave alone
 
 The circle of trust is back.

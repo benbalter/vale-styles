@@ -1,5 +1,9 @@
 $ cdf ${REPO}/fixtures/AIPatterns.ConfidenceOpeners
 $ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
-test.md:3:1:AIPatterns.ConfidenceOpeners:'Notably,' opens a sentence by announcing it matters. Cut the adverb and let the sentence prove it.
-test.md:5:17:AIPatterns.ConfidenceOpeners:'Importantly,' opens a sentence by announcing it matters. Cut the adverb and let the sentence prove it.
-test.md:7:1:AIPatterns.ConfidenceOpeners:'Crucially,' opens a sentence by announcing it matters. Cut the adverb and let the sentence prove it.
+test.md:3:1:AIPatterns.ConfidenceOpeners:'Notably,' opens a sentence by announcing it matters. Cut it and let the sentence prove it.
+test.md:5:17:AIPatterns.ConfidenceOpeners:'Importantly,' opens a sentence by announcing it matters. Cut it and let the sentence prove it.
+test.md:7:1:AIPatterns.ConfidenceOpeners:'Crucially,' opens a sentence by announcing it matters. Cut it and let the sentence prove it.
+test.md:9:1:AIPatterns.ConfidenceOpeners:'The truth is' opens a sentence by announcing it matters. Cut it and let the sentence prove it.
+test.md:11:18:AIPatterns.ConfidenceOpeners:'The reality is' opens a sentence by announcing it matters. Cut it and let the sentence prove it.
+test.md:13:1:AIPatterns.ConfidenceOpeners:'I'll be honest' opens a sentence by announcing it matters. Cut it and let the sentence prove it.
+test.md:15:1:AIPatterns.ConfidenceOpeners:'I’ll be honest' opens a sentence by announcing it matters. Cut it and let the sentence prove it.

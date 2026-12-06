@@ -4,3 +4,8 @@ test.md:3:15:BenBalter.Redundancy:'in order to' is wordy. Use 'to'.
 test.md:5:1:BenBalter.Redundancy:'The vast majority of' is wordy. Use 'most'.
 test.md:7:19:BenBalter.Redundancy:'on a daily basis' is wordy. Use 'daily'.
 test.md:9:15:BenBalter.Redundancy:'make a decision' is wordy. Use 'decide'.
+test.md:11:7:BenBalter.Redundancy:'perform an analysis of' is wordy. Use 'analyze'.
+test.md:13:8:BenBalter.Redundancy:'perform a review of' is wordy. Use 'review'.
+test.md:15:9:BenBalter.Redundancy:'perform an evaluation of' is wordy. Use 'evaluate'.
+test.md:17:7:BenBalter.Redundancy:'conduct an assessment of' is wordy. Use 'assess'.
+test.md:19:12:BenBalter.Redundancy:'conduct an investigation into' is wordy. Use 'investigate'.

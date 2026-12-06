@@ -1,0 +1,9 @@
+extends: existence
+message: "'%s' is bold text standing in for a heading. Use a real Markdown heading so screen readers can navigate to it."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/BoldHeadings.yml
+level: warning
+scope: raw
+# A short bold line on its own, with no sentence punctuation, so a bolded
+# paragraph ("**Update: comments are closed.**") and list lead-ins stay quiet.
+raw:
+  - '(?m)^\*\*[^*\n.!?]{1,60}\*\*:?[ \t]*$'

@@ -1,0 +1,5 @@
+$ cdf ${REPO}/fixtures/BenBalter.DashStandIns
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:18:BenBalter.DashStandIns:' - ' is a hyphen standing in for a dash. Use a comma, colon, parentheses, or split into two sentences.
+test.md:5:18:BenBalter.DashStandIns:' -- ' is a hyphen standing in for a dash. Use a comma, colon, parentheses, or split into two sentences.
+test.md:7:18:BenBalter.DashStandIns:'--' is a hyphen standing in for a dash. Use a comma, colon, parentheses, or split into two sentences.
