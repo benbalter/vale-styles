@@ -73,6 +73,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | `Redundancy` | suggestion | Wordy phrases with a shorter form ("in order to", "the vast majority of"). |
 | `SentanceSpacing` | warning | Double spaces between sentences. |
 | `Terms` | warning | Product names spelled wrong ("Github", "Javascript", "Wordpress"). |
+| `ThinSections` | suggestion | A heading over a section of under 25 words, where a heading adds structure the content doesn't need. |
 | `So` | warning | Sentences that open with "so". |
 
 ## AIPatterns rules

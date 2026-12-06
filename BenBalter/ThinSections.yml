@@ -1,0 +1,32 @@
+extends: script
+message: "This section is under 25 words. Fold it into the one before, or drop the heading."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/ThinSections.yml
+level: suggestion
+scope: raw
+script: |
+  text := import("text")
+  matches := []
+  lines := text.split(scope, "\n")
+  heads := []
+  fence := false
+  pos := 0
+  for line in lines {
+    if text.has_prefix(text.trim_space(line), "```") {
+      fence = !fence
+    } else if !fence {
+      h := text.re_find(`^(#{2,6}) \S`, line)
+      if h != undefined {
+        heads = append(heads, {begin: pos, end: pos + len(line), level: len(h[0][1].text), words: 0})
+      } else if len(heads) > 0 {
+        heads[len(heads)-1].words += len(text.fields(line))
+      }
+    }
+    pos += len(line) + 1
+  }
+  for i := 0; i < len(heads) - 1; i++ {
+    h := heads[i]
+    if heads[i+1].level > h.level { continue }
+    if h.words < 25 {
+      matches = append(matches, {begin: h.begin, end: h.end})
+    }
+  }
