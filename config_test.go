@@ -72,6 +72,9 @@ func lintAsConsumer(t *testing.T, packages, basedOn, extra, doc string) map[stri
 	run := func(args ...string) []byte {
 		cmd := exec.Command("vale", append([]string{"--no-global"}, args...)...)
 		cmd.Dir = dir
+		// --no-global doesn't hide the user's global styles folder, whose
+		// older proselint would shadow same-named rules from the synced one.
+		cmd.Env = append(os.Environ(), "VALE_STYLES_PATH="+filepath.Join(dir, "styles"))
 		out, err := cmd.Output()
 		if err != nil {
 			t.Fatalf("vale %v: %v\n%s", args, err, out)
@@ -97,8 +100,8 @@ func TestConfigPackage(t *testing.T) {
 	if testing.Short() {
 		t.Skip("downloads write-good and proselint")
 	}
-	doc := "The plan was approved by the team, and it is very unique.\n"
-	baseline := []string{"write-good.E-Prime", "write-good.Passive", "write-good.TooWordy"}
+	doc := "The plan was approved by the team, and it is very unique.\n\nThe open source community agreed. Call it \"done\" today.\n"
+	baseline := []string{"write-good.E-Prime", "write-good.Passive", "write-good.TooWordy", "proselint.PhrasalAdjectives", "proselint.CurlyQuotes"}
 
 	got := lintAsConsumer(t, "write-good, proselint", "write-good, proselint", "", doc)
 	for _, c := range baseline {
