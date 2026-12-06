@@ -11,7 +11,7 @@ Add the package to your `.vale.ini` and enable the style:
 
 ```ini
 StylesPath = .github/styles
-Packages = https://github.com/benbalter/vale-styles/releases/download/v0.0.11/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.11/AIPatterns.zip
+Packages = https://github.com/benbalter/vale-styles/releases/download/v0.0.12/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.12/AIPatterns.zip
 
 [*.md]
 BasedOnStyles = BenBalter, AIPatterns
@@ -37,7 +37,7 @@ version, so CI and a laptop running different Vale releases end up enforcing
 different rules.
 
 ```ini
-Packages = https://github.com/vale-cli/write-good/releases/download/v0.5.1/write-good.zip, https://github.com/vale-cli/proselint/releases/download/v0.4.0/proselint.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.11/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.11/AIPatterns.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.11/BenBalterConfig.zip
+Packages = https://github.com/vale-cli/write-good/releases/download/v0.5.1/write-good.zip, https://github.com/vale-cli/proselint/releases/download/v0.4.0/proselint.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.12/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.12/AIPatterns.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.12/BenBalterConfig.zip
 ```
 
 Vale reads it before your own `.vale.ini`, so you can still turn any of those
