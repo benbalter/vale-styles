@@ -25,3 +25,33 @@ swap:
   hi guys: hi folks, hi everyone
   you guys: you all, folks
   (?:thanks|thank you),? guys: thanks, folks
+  # Ablist and hiring-ad terms, from alex (retext-equality, MIT) and Joblint
+  # (MIT). Each has zero or one hit in Ben's posts. His plain and technical
+  # senses stay out: "dumb" ("dumb core, smart edge"), "hero", the verb
+  # "retard", "lame duck", "nuts and bolts", and "tone-deaf" (two posts).
+  crazy: wild, surprising
+  insanely: remarkably
+  insane: wild, unbelievable
+  'lame(?! duck)': boring, weak
+  crippled: broken, hobbled
+  crippling: severe
+  idiotic: foolish
+  idiots?: fool
+  moronic: foolish
+  morons?: fool
+  maniacs?: fanatic, enthusiast
+  lunatic: fanatic
+  psycho: erratic
+  # Cliches owns "keep it simple, stupid".
+  '(?<!simple, )stupid': foolish, silly
+  '(?<=\b(?:is|are|go|goes|went|gone|me|you|them) )nuts\b': unreasonable, frustrated
+  '(?:so|very|a (?:bit|little)) OCD': picky, particular
+  '(?:turn(?:s|ed|ing)? )?a blind eye(?: to)?': ignore
+  blind to: unaware of
+  deaf to: indifferent to
+  '(?:fall|falls|fell|falling) on deaf ears': go unheard
+  gurus?: expert
+  ninjas?: expert
+  'rock ?stars?': standout, expert
+  superstars?: standout
+  badass: impressive, skilled

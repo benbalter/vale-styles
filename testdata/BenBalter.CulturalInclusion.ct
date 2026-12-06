@@ -8,3 +8,28 @@ test.md:11:12:BenBalter.CulturalInclusion:Use inclusive language. Consider 'prim
 test.md:13:7:BenBalter.CulturalInclusion:Use inclusive language. Consider 'placeholder' instead of "dummy".
 test.md:15:1:BenBalter.CulturalInclusion:Use inclusive language. Consider 'hey folks, hey everyone' instead of "Hey guys".
 test.md:17:1:BenBalter.CulturalInclusion:Use inclusive language. Consider 'thanks, folks' instead of "Thanks, guys".
+test.md:19:18:BenBalter.CulturalInclusion:Use inclusive language. Consider 'wild, surprising' instead of "crazy".
+test.md:19:42:BenBalter.CulturalInclusion:Use inclusive language. Consider 'wild, unbelievable' instead of "insane".
+test.md:21:14:BenBalter.CulturalInclusion:Use inclusive language. Consider 'remarkably' instead of "insanely".
+test.md:21:48:BenBalter.CulturalInclusion:Use inclusive language. Consider 'boring, weak' instead of "lame".
+test.md:23:12:BenBalter.CulturalInclusion:Use inclusive language. Consider 'broken, hobbled' instead of "crippled".
+test.md:23:35:BenBalter.CulturalInclusion:Use inclusive language. Consider 'severe' instead of "crippling".
+test.md:25:9:BenBalter.CulturalInclusion:Use inclusive language. Consider 'fool' instead of "idiot".
+test.md:25:31:BenBalter.CulturalInclusion:Use inclusive language. Consider 'foolish' instead of "idiotic".
+test.md:25:45:BenBalter.CulturalInclusion:Use inclusive language. Consider 'fool' instead of "morons".
+test.md:25:56:BenBalter.CulturalInclusion:Use inclusive language. Consider 'foolish' instead of "moronic".
+test.md:27:8:BenBalter.CulturalInclusion:Use inclusive language. Consider 'fanatic, enthusiast' instead of "maniac".
+test.md:27:35:BenBalter.CulturalInclusion:Use inclusive language. Consider 'fanatic' instead of "lunatic".
+test.md:27:52:BenBalter.CulturalInclusion:Use inclusive language. Consider 'erratic' instead of "psycho".
+test.md:29:10:BenBalter.CulturalInclusion:Use inclusive language. Consider 'foolish, silly' instead of "stupid".
+test.md:29:46:BenBalter.CulturalInclusion:Use inclusive language. Consider 'unreasonable, frustrated' instead of "nuts".
+test.md:31:5:BenBalter.CulturalInclusion:Use inclusive language. Consider 'picky, particular' instead of "a bit OCD".
+test.md:33:12:BenBalter.CulturalInclusion:Use inclusive language. Consider 'ignore' instead of "turned a blind eye to".
+test.md:33:38:BenBalter.CulturalInclusion:Use inclusive language. Consider 'unaware of' instead of "blind to".
+test.md:33:60:BenBalter.CulturalInclusion:Use inclusive language. Consider 'indifferent to' instead of "deaf to".
+test.md:35:14:BenBalter.CulturalInclusion:Use inclusive language. Consider 'go unheard' instead of "fell on deaf ears".
+test.md:37:27:BenBalter.CulturalInclusion:Use inclusive language. Consider 'expert' instead of "ninja".
+test.md:37:36:BenBalter.CulturalInclusion:Use inclusive language. Consider 'standout, expert' instead of "rockstar".
+test.md:37:48:BenBalter.CulturalInclusion:Use inclusive language. Consider 'expert' instead of "guru".
+test.md:37:56:BenBalter.CulturalInclusion:Use inclusive language. Consider 'standout' instead of "superstar".
+test.md:37:69:BenBalter.CulturalInclusion:Use inclusive language. Consider 'impressive, skilled' instead of "badass".
