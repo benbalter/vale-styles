@@ -21,6 +21,7 @@ import (
 	"regexp"
 	"sort"
 	"strings"
+	"time"
 
 	"gopkg.in/yaml.v3"
 )
@@ -174,7 +175,7 @@ func tokensOfOtherRules() (map[string]bool, error) {
 
 // fetchRules downloads a style package zip and parses the named rules from it.
 func fetchRules(url string, names []string) ([]rule, error) {
-	resp, err := http.Get(url)
+	resp, err := (&http.Client{Timeout: time.Minute}).Get(url)
 	if err != nil {
 		return nil, err
 	}

@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  # release.yml calls this before publishing, so a tag can't ship untested rules.
+  workflow_call:
 
 permissions:
   contents: read
