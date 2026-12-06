@@ -64,6 +64,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | `CulturalInclusion` | warning | Non-inclusive language, with inclusive alternatives. |
 | `DashStandIns` | warning | A double hyphen or spaced hyphen (" -- ", " - ") standing in for a dash. |
 | `FillerWords` | warning | Filler that adds no meaning. |
+| `HeadingCase` | warning | Title Case Headings, where sentence case ("Content is king") reads easier. Common product names pass, and a project's Vale vocabulary adds its own. |
 | `HyphenatedAdverbs` | warning | Unneeded hyphens after `-ly` adverbs. |
 | `MeaningfulLinkWords` | warning | Non-descriptive link text ("click here", "here", "read more"). |
 | `NumericDates` | suggestion | All-numeric dates ("6/5/2026") that read differently across regions. |

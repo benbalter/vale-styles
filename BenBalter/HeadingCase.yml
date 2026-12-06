@@ -1,0 +1,72 @@
+extends: capitalization
+message: "'%s' should be in sentence case: capitalize only the first word and proper nouns."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/HeadingCase.yml
+level: warning
+scope: heading
+match: $sentence
+# Numbered and lettered headings ("3. Ship it", "B. The contract") start
+# after the marker.
+prefix: '^(?:\d+|[A-Za-z]|[ivxIVX]+)\.\s+'
+# Proper nouns that turn up in headings. A project's Vale vocabulary adds
+# its own.
+exceptions:
+  - I
+  - AI-\w+
+  - '@\w+'
+  - GitHub
+  - GitHub Pages
+  - GitHub Actions
+  - Cloudflare Workers
+  - GitLab
+  - Git
+  - Copilot
+  - Claude
+  - Anthropic
+  - ChatGPT
+  - OpenAI
+  - Google
+  - Microsoft
+  - Apple
+  - Amazon
+  - Cloudflare
+  - Slack
+  - Zoom
+  - LinkedIn
+  - YouTube
+  - Chrome
+  - Edge
+  - Firefox
+  - Safari
+  - VS Code
+  - Mac
+  - macOS
+  - iOS
+  - iPhone
+  - Linux
+  - Windows
+  - Docker
+  - Docker Compose
+  - Kubernetes
+  - Markdown
+  - JavaScript
+  - TypeScript
+  - Python
+  - Ruby
+  - Rails
+  - Node.js
+  - React
+  - Astro
+  - Tailwind
+  - Jekyll
+  - WordPress
+  - Playwright
+  - Pandoc
+  - Vale
+  - LanguageTool
+  - Grammarly
+  - Harper
+  - Caddy
+  - AdGuard
+  - Home Assistant
+  - English
+  - Congress
