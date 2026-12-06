@@ -132,7 +132,33 @@ It's a long shot. Get the lay of the land before the game of telephone starts.
 
 The front-runner said the old data is fair game.
 
+Let's ideate, then socialize the proposal and sync up on net new work.
+
+She's my thought partner on the flywheel.
+
+Cover your bases with a single pane of glass for strategic alignment.
+
+It's a needle-moving idea, so put a pin in it and pre-wire the vote.
+
+Wordsmith the memo, upskill the team, and list the key takeaways.
+
+Find the quick wins before you peel the onion.
+
+The VP gave us air cover. Going forward, we'll incentivize core competencies.
+
+Reach out once you bake in the tests. The tests are baked into the build.
+
+The human capital team is dogfooding the app so we can level up and fail fast.
+
+The plan is operationalized.
+
 ## Leave alone
+
+Bake the bread in the oven.
+
+She reached for the shelf. The game went on going forward and back.
+
+The sync finished. The fly landed on the wheel.
 
 The circle of trust is back.
 

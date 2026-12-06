@@ -145,4 +145,33 @@ test.md:131:27:BenBalter.CorporateSpeak:'lay of the land' is corporate speak.
 test.md:131:54:BenBalter.CorporateSpeak:'game of telephone' is corporate speak.
 test.md:133:5:BenBalter.CorporateSpeak:'front-runner' is corporate speak.
 test.md:133:39:BenBalter.CorporateSpeak:'fair game' is corporate speak.
-test.md:153:7:BenBalter.CorporateSpeak:'touch base' is corporate speak.
+test.md:135:7:BenBalter.CorporateSpeak:'ideate' is corporate speak.
+test.md:135:20:BenBalter.CorporateSpeak:'socialize the proposal' is corporate speak.
+test.md:135:47:BenBalter.CorporateSpeak:'sync up' is corporate speak.
+test.md:135:58:BenBalter.CorporateSpeak:'net new' is corporate speak.
+test.md:137:10:BenBalter.CorporateSpeak:'thought partner' is corporate speak.
+test.md:137:33:BenBalter.CorporateSpeak:'flywheel' is corporate speak.
+test.md:139:1:BenBalter.CorporateSpeak:'Cover your bases' is corporate speak.
+test.md:139:25:BenBalter.CorporateSpeak:'single pane of glass' is corporate speak.
+test.md:139:50:BenBalter.CorporateSpeak:'strategic alignment' is corporate speak.
+test.md:141:8:BenBalter.CorporateSpeak:'needle-moving' is corporate speak.
+test.md:141:31:BenBalter.CorporateSpeak:'put a pin in it' is corporate speak.
+test.md:141:51:BenBalter.CorporateSpeak:'pre-wire' is corporate speak.
+test.md:143:1:BenBalter.CorporateSpeak:'Wordsmith' is corporate speak.
+test.md:143:21:BenBalter.CorporateSpeak:'upskill' is corporate speak.
+test.md:143:52:BenBalter.CorporateSpeak:'key takeaways' is corporate speak.
+test.md:145:10:BenBalter.CorporateSpeak:'quick wins' is corporate speak.
+test.md:145:32:BenBalter.CorporateSpeak:'peel the onion' is corporate speak.
+test.md:147:16:BenBalter.CorporateSpeak:'air cover' is corporate speak.
+test.md:147:27:BenBalter.CorporateSpeak:'Going forward' is corporate speak.
+test.md:147:48:BenBalter.CorporateSpeak:'incentivize' is corporate speak.
+test.md:147:60:BenBalter.CorporateSpeak:'core competencies' is corporate speak.
+test.md:149:1:BenBalter.CorporateSpeak:'Reach out' is corporate speak.
+test.md:149:20:BenBalter.CorporateSpeak:'bake in' is corporate speak.
+test.md:149:53:BenBalter.CorporateSpeak:'baked into' is corporate speak.
+test.md:151:5:BenBalter.CorporateSpeak:'human capital' is corporate speak.
+test.md:151:27:BenBalter.CorporateSpeak:'dogfooding' is corporate speak.
+test.md:151:56:BenBalter.CorporateSpeak:'level up' is corporate speak.
+test.md:151:69:BenBalter.CorporateSpeak:'fail fast' is corporate speak.
+test.md:153:13:BenBalter.CorporateSpeak:'operationalized' is corporate speak.
+test.md:179:7:BenBalter.CorporateSpeak:'touch base' is corporate speak.

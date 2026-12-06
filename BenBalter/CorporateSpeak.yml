@@ -169,3 +169,34 @@ tokens:
   - game of telephone
   - 'front[- ]runners?'
   - fair game
+  # Office jargon. The archive posts that used any of it were edited to
+  # match, except where a post talks about the word itself.
+  - 'ideat(?:e|es|ed|ing|ion)'
+  - 'socializ(?:e|es|ed|ing) (?:the|this|that|an?|your|our|my) (?:idea|plan|proposal|doc|document|change)s?'
+  - 'sync(?:s|ed|ing)? up'
+  - 'net[- ]new'
+  - thought partners?
+  - 'flywheels?'
+  - 'cover(?:s|ed|ing)? (?:all )?(?:your|our|the|my|their) bases'
+  - single pane of glass
+  - '(?:strategic|stakeholder) alignment'
+  - 'needle[- ]moving'
+  - 'put(?:s|ting)? a pin in (?:it|this|that)'
+  - 'pre-?wir(?:e|es|ed|ing)'
+  - 'wordsmith(?:s|ed|ing)?'
+  - '(?:up|re)skill(?:s|ed|ing)?'
+  - key takeaways?
+  - quick wins?
+  - 'peel(?:s|ed|ing)? (?:back )?(?:the|that|this) onion'
+  - air cover
+  - 'going forward(?=[,.;])'
+  - 'incentiviz(?:e|es|ed|ing)'
+  - 'core competenc(?:y|ies)'
+  - '(?<!free to )reach(?:es|ed|ing)? out\b'
+  - '(?:bake|bakes|baking|baked) (?:(?:it|that|this|them) )?in(?:to)?\b(?! (?:the|an?) oven)'
+  - 'baked-in'
+  - human capital
+  - 'dog ?food(?:ing|ed|s)?'
+  - 'level(?:s|ed|led|ing|ling)? up\b'
+  - 'fail(?:s|ing)? fast'
+  - 'operationaliz(?:e|es|ed|ing|ation)'
