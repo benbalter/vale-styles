@@ -4,6 +4,11 @@
 // this repo; pass its path.
 //
 //	go run ./cmd/calibrate -rules AIPatterns.MicDrop,BenBalter.So ~/projects/blog/posts
+//	go run ./cmd/calibrate -styles /tmp/ai-tells/styles -based ai-tells ~/projects/blog/posts
+//
+// -styles measures another package's rules, to decide which are worth
+// adapting here. Point it at the folder that holds the style folder (the
+// unpacked zip's styles/), not the zip's top level.
 //
 // Files named with a YYYY-MM date prefix are split at -split (default
 // 2022-12, ChatGPT's release); other files count toward "undated". Rates are
@@ -32,16 +37,22 @@ var (
 )
 
 func main() {
-	rulesFlag := flag.String("rules", "", "comma-separated rule IDs to measure (default: every rule in both styles)")
+	rulesFlag := flag.String("rules", "", "comma-separated rule IDs to measure (default: every rule in -based)")
+	stylesFlag := flag.String("styles", "", "StylesPath to load rules from, such as an unpacked upstream package (default: this repo)")
+	basedFlag := flag.String("based", "BenBalter, AIPatterns", "styles to measure when -rules is empty")
 	split := flag.String("split", "2022-12", "YYYY-MM that starts the \"after\" era")
 	top := flag.Int("top", 5, "most common matches to show per rule")
 	flag.Parse()
 	if flag.NArg() == 0 {
-		fmt.Fprintln(os.Stderr, "usage: calibrate [-rules A.B,C.D] [-split YYYY-MM] <corpus-dir>...")
+		fmt.Fprintln(os.Stderr, "usage: calibrate [-rules A.B,C.D] [-styles DIR -based Style] [-split YYYY-MM] <corpus-dir>...")
 		os.Exit(2)
 	}
-	repo, err := os.Getwd()
-	check(err)
+	stylesPath := *stylesFlag
+	if stylesPath == "" {
+		repo, err := os.Getwd()
+		check(err)
+		stylesPath = repo
+	}
 
 	words := map[string]int{}
 	files := map[string][]string{}
@@ -67,9 +78,9 @@ func main() {
 	cfg, err := os.CreateTemp("", "calibrate-*.ini")
 	check(err)
 	defer os.Remove(cfg.Name())
-	fmt.Fprintf(cfg, "StylesPath = %s\nMinAlertLevel = suggestion\n\n[formats]\nmdx = md\n\n[*.{md,mdx}]\n", repo)
+	fmt.Fprintf(cfg, "StylesPath = %s\nMinAlertLevel = suggestion\n\n[formats]\nmdx = md\n\n[*.{md,mdx}]\n", stylesPath)
 	if *rulesFlag == "" {
-		fmt.Fprintln(cfg, "BasedOnStyles = BenBalter, AIPatterns")
+		fmt.Fprintf(cfg, "BasedOnStyles = %s\n", *basedFlag)
 	} else {
 		for _, r := range strings.Split(*rulesFlag, ",") {
 			fmt.Fprintf(cfg, "%s = YES\n", strings.TrimSpace(r))
@@ -80,7 +91,7 @@ func main() {
 	hits := map[string]map[string][]string{} // rule -> era -> matches
 	for era, paths := range files {
 		cmd := exec.Command("vale", append([]string{"--no-global", "--config=" + cfg.Name(), "--output=JSON", "--no-exit"}, paths...)...)
-		cmd.Env = append(os.Environ(), "VALE_STYLES_PATH="+repo)
+		cmd.Env = append(os.Environ(), "VALE_STYLES_PATH="+stylesPath)
 		out, err := cmd.Output()
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "vale: %v\n%s", err, out)
