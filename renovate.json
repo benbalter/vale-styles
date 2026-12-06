@@ -1,4 +1,20 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>benbalter/renovate-config", "customManagers:githubActionsVersions"]
+  "extends": [
+    "github>benbalter/renovate-config",
+    "customManagers:githubActionsVersions"
+  ],
+  "customManagers": [
+    {
+      "description": "Upstream style releases that cmd/cliches vendors into BenBalter/Cliches.yml. A bump makes TestClichesUpToDate fail until script/cliches regenerates the file.",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^cmd/cliches/main\\.go$/"
+      ],
+      "matchStrings": [
+        "https://github\\.com/(?<depName>[^/]+/[^/]+)/releases/download/(?<currentValue>[^/]+)/"
+      ],
+      "datasourceTemplate": "github-releases"
+    }
+  ]
 }

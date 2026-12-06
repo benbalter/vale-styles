@@ -1,0 +1,6 @@
+#!/bin/sh
+#
+# Regenerate BenBalter/Cliches.yml from the pinned proselint and write-good
+# releases in cmd/cliches. Pass -check to fail if it's stale instead.
+
+exec go run ./cmd/cliches "$@"
