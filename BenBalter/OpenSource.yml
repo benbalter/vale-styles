@@ -1,0 +1,10 @@
+extends: substitution
+message: "Use '%s' instead of '%s'."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/OpenSource.yml
+level: warning
+ignorecase: true
+# "Open source" is a proper noun phrase, not a compound adjective, so it stays
+# unhyphenated even before a noun ("open source community"), per the Open
+# Source Initiative. Verbs ("open-sourced", "open-sourcing") don't match.
+swap:
+  open-source: open source

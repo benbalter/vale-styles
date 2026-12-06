@@ -62,6 +62,7 @@ severity (or turn it off) in your own `.vale.ini` — e.g. `BenBalter.Buzzwords 
 | `HyphenatedAdverbs` | warning | Unneeded hyphens after `-ly` adverbs. |
 | `MeaningfulLinkWords` | warning | Non-descriptive link text ("click here", "this"). |
 | `NumericDates` | suggestion | All-numeric dates ("6/5/2026") that read differently across regions. |
+| `OpenSource` | warning | Hyphenated "open-source", which stays two words even before a noun. |
 | `OxfordComma` | warning | Missing serial comma in lists of three or more. |
 | `Redundancy` | suggestion | Wordy phrases with a shorter form ("in order to", "the vast majority of"). |
 | `SentanceSpacing` | warning | Double spaces between sentences. |

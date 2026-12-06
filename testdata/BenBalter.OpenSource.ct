@@ -1,0 +1,4 @@
+$ cdf ${REPO}/fixtures/BenBalter.OpenSource
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:5:BenBalter.OpenSource:Use 'open source' instead of 'open-source'.
+test.md:5:1:BenBalter.OpenSource:Use 'open source' instead of 'Open-Source'.
