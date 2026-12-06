@@ -48,6 +48,66 @@ Onboarding is our biggest pain point, so what's the game plan?
 
 Automation is a double-edged sword.
 
+That question was a curveball, and right off the bat we hit three strikes.
+
+It was a Hail Mary, so we punted and moved the goalposts.
+
+Let's level the playing field, up the ante, and keep an ace up your sleeve.
+
+Keep a poker face, give them top cover, and don't give them ammunition.
+
+We were in the trenches, rallying the troops in the war room.
+
+Don't paper over it or keep spreading the gospel after drinking the Kool-Aid.
+
+Stop passing the buck; read the room and pull the plug.
+
+Let me tee up the discussion: you can't have your cake and eat it.
+
+We heard crickets and spun our wheels.
+
+Swing for the fences and go to bat for the team, but skip the inside baseball.
+
+Take a rain check, play hardball, and stop the Monday-morning quarterbacking.
+
+It was a full-court press, and the ball is in your court.
+
+The vote came down to the wire, neck and neck.
+
+Roll with the punches, even below the belt; we were saved by the bell.
+
+The gloves are off, and this is right up your alley.
+
+Don't kick the can down the road or throw anyone under the bus.
+
+We bit off more than we could chew. Don't bite off more than you can chew.
+
+Someone will spill the beans, and we'll bring home the bacon.
+
+The proof is in the pudding, though it's not my cup of tea.
+
+Let's take it offline. It's not a bug, it's a feature. Or a feature, not a bug.
+
+It is what it is, so read between the lines.
+
+Shed some light on it: it's a breath of fresh air.
+
+Who calls the shots? Don't phone it in.
+
+It's on the radar. Push the envelope and take it to the next level.
+
+That's the name of the game. Say goodbye to toil.
+
+It's the gold standard and state-of-the-art, a real moonshot.
+
+Trim the fat. There's no silver bullet, magic bullet, or holy grail.
+
+Docs are our secret weapon, though it's like herding cats.
+
+Leads wear many hats and bring experience to the table, no knee-jerk calls.
+
+We hit a home run and a slam dunk.
+
 ## Leave alone
 
 The circle of trust is back.
@@ -67,3 +127,7 @@ The ocean was too cold to boil anything.
 ## Flag with a curly apostrophe
 
 Let’s touch base on Friday.
+
+The radar team tracks weather.
+
+The band played in a cricket field.

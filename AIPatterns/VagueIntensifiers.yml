@@ -11,3 +11,7 @@ tokens:
   - incredibly valuable
   - incredibly powerful
   - highly effective
+  # From the book's textlint rules; no hits in Ben's posts.
+  - extremely important
+  - significantly improved
+  - major impact

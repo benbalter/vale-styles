@@ -9,22 +9,22 @@ tokens:
   - hit the ground running
   - get the ball rolling
   - low-hanging fruit
-  - thrown under the bus
+  - under the bus
   - think outside the box
   - touch(?:ed|ing)? base
   - get my manager['’]s blessing
-  - it['’]s on my radar
+  - on (?:the |my |our |your )?radar
   - ping me
   - i don['’]t have the bandwidth
   - no[- ]brainer
   - par for the course
   - bang for your buck
-  - move the goal post
+  - mov(?:e[sd]?|ing) the goal ?posts?
   - apples to apples
   - win-win
   - circl(?:e|ed|ing) back
   - all hands on deck
-  - take this offline
+  - take (?:it|this|that) offline
   - drill(?:s|ed|ing)?[- ]down
   - elephant in the room
   - on my plate
@@ -32,11 +32,11 @@ tokens:
   - deep dive
   - loop(?:ed|ing)? (?:me|you|them|him|her|us) in
   - drop(?:ped|s)? the ball
-  - hit a home run
+  - home runs?
   - punt(?:ed|ing)? on
   - out of left field
   - step up to the plate
-  - a slam dunk
+  - slam[- ]dunks?
   - boil(?:s|ed|ing)? the ocean
   - open(?:s|ed|ing)? the kimono
   - peel(?:s|ed|ing)? back the onion
@@ -68,3 +68,75 @@ tokens:
   - pain points?
   - game plans?
   - double-edged swords?
+  # Idioms and clichés from the book's own textlint rules, kept only where they
+  # never appear in Ben's posts ("best practices", "bottom line", and "seat
+  # at the table" do, so they stay out).
+  - curveball
+  - right off the bat
+  - three strikes
+  - hail mary
+  - 'punt(?:ed|ing)?\b(?! (?:on|return))'
+  - 'levels? the playing field'
+  - up the ante
+  - 'ace up (?:your|their|his|her|one[''’]s) sleeve'
+  - poker face
+  - top cover
+  - 'give[sn]? (?:\w+ )?ammunition'
+  - in the trenches
+  - 'rally(?:ing)? the troops'
+  - war room
+  - 'paper(?:ed|ing)? over'
+  - spreading the gospel
+  - 'drink(?:ing)? the Kool-Aid'
+  - 'pass(?:ing|ed) the buck'
+  - 'read(?:ing)? the room'
+  - 'pull(?:ed|ing)? the plug'
+  - 'tee[ds]? up'
+  - 'have (?:your|their|his|her) cake and eat it'
+  - crickets
+  - 'spun (?:their |our |your )?wheels'
+  - 'swing(?:ing)? for the fences'
+  - 'go(?:es|ing)? to bat for'
+  - inside baseball
+  - rain check
+  - 'play(?:ing)? hardball'
+  - '(?:Monday[- ]morning|armchair) quarterback(?:ing)?'
+  - 'full[- ]court press'
+  - 'ball(?:[''’]s| is) in (?:your|their|his|her|our) court'
+  - down to the wire
+  - neck and neck
+  - 'roll(?:ing)? with the punches'
+  - below the belt
+  - saved by the bell
+  - 'the gloves (?:are|come) off'
+  - 'right up (?:your|their|his|her|my|our) alley'
+  - 'kick(?:ed|ing)? the can down the road'
+  - 'bite off more than (?:you|they|he|she|we|I) can chew'
+  - 'spill(?:ing)? the beans'
+  - 'bring(?:ing)? home the bacon'
+  - proof is in the pudding
+  - '(?:not |isn[''’]t )?(?:my|their|his|her|your) cup of tea'
+  - '(?:not|n''t) a (?:\w+ )?bug[—–\-,;:]\s*it[''’]?s (?:a |the |an )?(?:\w+ )?feature'
+  - 'a feature[,;:—–\-]?\s*not (?:a )?bug'
+  - it is what it is
+  - read between the lines
+  - 'shed(?:s|ding)? (?:some |more )?light on'
+  - breath of fresh air
+  - 'call(?:s|ing|ed)? the shots'
+  - 'phon(?:e[sd]?|ing) it in'
+  - 'push(?:ing|es|ed)? the envelope'
+  - 'take (?:it |this |things )?to the next level'
+  - the name of the game
+  - say goodbye to
+  - gold standard
+  - 'state[- ]of[- ]the[- ]art'
+  - moonshot
+  - trim the fat
+  - silver bullet
+  - magic bullet
+  - holy grail
+  - secret weapon
+  - herding cats
+  - 'wear(?:s|ing)? many hats'
+  - 'bring(?:s|ing)? (?:\w+ )?to the table'
+  - 'knee[- ]jerk'

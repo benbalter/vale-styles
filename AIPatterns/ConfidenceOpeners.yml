@@ -11,3 +11,5 @@ nonword: true
 tokens:
   - '(?:^|(?<=[.!?]\s))(?:Notably|Importantly|Crucially|Interestingly|Significantly|Undeniably|Fundamentally),'
   - '(?:^|(?<=[.!?]\s))(?:The (?:truth|reality) is|I[''’]ll be honest)\b'
+  # From the book's textlint rules; no hits in Ben's posts.
+  - '(?:^|(?<=[.!?]\s))Let[''’]s (?:face it|be honest)\b'

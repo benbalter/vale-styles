@@ -15,3 +15,5 @@ tokens:
   - But why does this matter
   - So how do we
   - So how do you
+  # From the book's textlint rules: the bare form, at a sentence start.
+  - '(?:^|(?<=[.!?]\s))What does this mean\?'

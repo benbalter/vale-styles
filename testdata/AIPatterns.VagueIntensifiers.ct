@@ -3,3 +3,6 @@ $ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
 test.md:3:9:AIPatterns.VagueIntensifiers:'truly unique' is a vague intensifier. Be specific or provide evidence.
 test.md:5:13:AIPatterns.VagueIntensifiers:'highly effective' is a vague intensifier. Be specific or provide evidence.
 test.md:7:13:AIPatterns.VagueIntensifiers:'incredibly valuable' is a vague intensifier. Be specific or provide evidence.
+test.md:9:9:AIPatterns.VagueIntensifiers:'extremely important' is a vague intensifier. Be specific or provide evidence.
+test.md:11:9:AIPatterns.VagueIntensifiers:'significantly improved' is a vague intensifier. Be specific or provide evidence.
+test.md:13:10:AIPatterns.VagueIntensifiers:'major impact' is a vague intensifier. Be specific or provide evidence.

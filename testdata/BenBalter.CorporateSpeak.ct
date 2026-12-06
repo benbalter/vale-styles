@@ -41,4 +41,79 @@ test.md:45:29:BenBalter.CorporateSpeak:'drill down' is corporate speak.
 test.md:47:27:BenBalter.CorporateSpeak:'pain point' is corporate speak.
 test.md:47:53:BenBalter.CorporateSpeak:'game plan' is corporate speak.
 test.md:49:17:BenBalter.CorporateSpeak:'double-edged sword' is corporate speak.
-test.md:69:7:BenBalter.CorporateSpeak:'touch base' is corporate speak.
+test.md:51:21:BenBalter.CorporateSpeak:'curveball' is corporate speak.
+test.md:51:36:BenBalter.CorporateSpeak:'right off the bat' is corporate speak.
+test.md:51:61:BenBalter.CorporateSpeak:'three strikes' is corporate speak.
+test.md:53:10:BenBalter.CorporateSpeak:'Hail Mary' is corporate speak.
+test.md:53:27:BenBalter.CorporateSpeak:'punted' is corporate speak.
+test.md:53:38:BenBalter.CorporateSpeak:'moved the goalposts' is corporate speak.
+test.md:55:7:BenBalter.CorporateSpeak:'level the playing field' is corporate speak.
+test.md:55:32:BenBalter.CorporateSpeak:'up the ante' is corporate speak.
+test.md:55:57:BenBalter.CorporateSpeak:'ace up your sleeve' is corporate speak.
+test.md:57:8:BenBalter.CorporateSpeak:'poker face' is corporate speak.
+test.md:57:30:BenBalter.CorporateSpeak:'top cover' is corporate speak.
+test.md:57:51:BenBalter.CorporateSpeak:'give them ammunition' is corporate speak.
+test.md:59:9:BenBalter.CorporateSpeak:'in the trenches' is corporate speak.
+test.md:59:26:BenBalter.CorporateSpeak:'rallying the troops' is corporate speak.
+test.md:59:53:BenBalter.CorporateSpeak:'war room' is corporate speak.
+test.md:61:7:BenBalter.CorporateSpeak:'paper over' is corporate speak.
+test.md:61:29:BenBalter.CorporateSpeak:'spreading the gospel' is corporate speak.
+test.md:61:56:BenBalter.CorporateSpeak:'drinking the Kool-Aid' is corporate speak.
+test.md:63:6:BenBalter.CorporateSpeak:'passing the buck' is corporate speak.
+test.md:63:24:BenBalter.CorporateSpeak:'read the room' is corporate speak.
+test.md:63:42:BenBalter.CorporateSpeak:'pull the plug' is corporate speak.
+test.md:65:8:BenBalter.CorporateSpeak:'tee up' is corporate speak.
+test.md:65:41:BenBalter.CorporateSpeak:'have your cake and eat it' is corporate speak.
+test.md:67:10:BenBalter.CorporateSpeak:'crickets' is corporate speak.
+test.md:67:23:BenBalter.CorporateSpeak:'spun our wheels' is corporate speak.
+test.md:69:1:BenBalter.CorporateSpeak:'Swing for the fences' is corporate speak.
+test.md:69:26:BenBalter.CorporateSpeak:'go to bat for' is corporate speak.
+test.md:69:63:BenBalter.CorporateSpeak:'inside baseball' is corporate speak.
+test.md:71:8:BenBalter.CorporateSpeak:'rain check' is corporate speak.
+test.md:71:20:BenBalter.CorporateSpeak:'play hardball' is corporate speak.
+test.md:71:48:BenBalter.CorporateSpeak:'Monday-morning quarterbacking' is corporate speak.
+test.md:73:10:BenBalter.CorporateSpeak:'full-court press' is corporate speak.
+test.md:73:36:BenBalter.CorporateSpeak:'ball is in your court' is corporate speak.
+test.md:75:15:BenBalter.CorporateSpeak:'down to the wire' is corporate speak.
+test.md:75:33:BenBalter.CorporateSpeak:'neck and neck' is corporate speak.
+test.md:77:1:BenBalter.CorporateSpeak:'Roll with the punches' is corporate speak.
+test.md:77:29:BenBalter.CorporateSpeak:'below the belt' is corporate speak.
+test.md:77:53:BenBalter.CorporateSpeak:'saved by the bell' is corporate speak.
+test.md:79:1:BenBalter.CorporateSpeak:'The gloves are off' is corporate speak.
+test.md:79:33:BenBalter.CorporateSpeak:'right up your alley' is corporate speak.
+test.md:81:7:BenBalter.CorporateSpeak:'kick the can down the road' is corporate speak.
+test.md:81:50:BenBalter.CorporateSpeak:'under the bus' is corporate speak.
+test.md:83:43:BenBalter.CorporateSpeak:'bite off more than you can chew' is corporate speak.
+test.md:85:14:BenBalter.CorporateSpeak:'spill the beans' is corporate speak.
+test.md:85:41:BenBalter.CorporateSpeak:'bring home the bacon' is corporate speak.
+test.md:87:5:BenBalter.CorporateSpeak:'proof is in the pudding' is corporate speak.
+test.md:87:42:BenBalter.CorporateSpeak:'not my cup of tea' is corporate speak.
+test.md:89:7:BenBalter.CorporateSpeak:'take it offline' is corporate speak.
+test.md:89:29:BenBalter.CorporateSpeak:'not a bug, it's a feature' is corporate speak.
+test.md:89:59:BenBalter.CorporateSpeak:'a feature, not a bug' is corporate speak.
+test.md:91:1:BenBalter.CorporateSpeak:'It is what it is' is corporate speak.
+test.md:91:22:BenBalter.CorporateSpeak:'read between the lines' is corporate speak.
+test.md:93:1:BenBalter.CorporateSpeak:'Shed some light on' is corporate speak.
+test.md:93:31:BenBalter.CorporateSpeak:'breath of fresh air' is corporate speak.
+test.md:95:5:BenBalter.CorporateSpeak:'calls the shots' is corporate speak.
+test.md:95:28:BenBalter.CorporateSpeak:'phone it in' is corporate speak.
+test.md:97:6:BenBalter.CorporateSpeak:'on the radar' is corporate speak.
+test.md:97:20:BenBalter.CorporateSpeak:'Push the envelope' is corporate speak.
+test.md:97:42:BenBalter.CorporateSpeak:'take it to the next level' is corporate speak.
+test.md:99:8:BenBalter.CorporateSpeak:'the name of the game' is corporate speak.
+test.md:99:30:BenBalter.CorporateSpeak:'Say goodbye to' is corporate speak.
+test.md:101:10:BenBalter.CorporateSpeak:'gold standard' is corporate speak.
+test.md:101:28:BenBalter.CorporateSpeak:'state-of-the-art' is corporate speak.
+test.md:101:53:BenBalter.CorporateSpeak:'moonshot' is corporate speak.
+test.md:103:1:BenBalter.CorporateSpeak:'Trim the fat' is corporate speak.
+test.md:103:26:BenBalter.CorporateSpeak:'silver bullet' is corporate speak.
+test.md:103:41:BenBalter.CorporateSpeak:'magic bullet' is corporate speak.
+test.md:103:58:BenBalter.CorporateSpeak:'holy grail' is corporate speak.
+test.md:105:14:BenBalter.CorporateSpeak:'secret weapon' is corporate speak.
+test.md:105:46:BenBalter.CorporateSpeak:'herding cats' is corporate speak.
+test.md:107:7:BenBalter.CorporateSpeak:'wear many hats' is corporate speak.
+test.md:107:26:BenBalter.CorporateSpeak:'bring experience to the table' is corporate speak.
+test.md:107:60:BenBalter.CorporateSpeak:'knee-jerk' is corporate speak.
+test.md:109:10:BenBalter.CorporateSpeak:'home run' is corporate speak.
+test.md:109:25:BenBalter.CorporateSpeak:'slam dunk' is corporate speak.
+test.md:129:7:BenBalter.CorporateSpeak:'touch base' is corporate speak.
