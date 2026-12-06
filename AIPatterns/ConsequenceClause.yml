@@ -1,0 +1,17 @@
+extends: existence
+message: "'%s' draws the conclusion for the reader. End the sentence at the comma and state the effect as its own claim."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/ConsequenceClause.yml
+ignorecase: true
+level: suggestion
+nonword: true
+# Adapted from tbhb/vale-ai-tells ConsequenceClause (MIT, see
+# LICENSE-vale-ai-tells), whose comments document the gate: ", so" plus a
+# determiner, a short noun phrase, and a present-tense verb that isn't a
+# copula or modal ("the styles ship as release assets, so the version pins
+# itself"). The human shapes (", so it", ", so that", ", so the order
+# doesn't matter") stay out. In Ben's posts: 0 hits before 2022-12, then
+# 0.23 per 1,000 words across four posts after. A suggestion, not the
+# upstream error: it's ordinary grammar, and one is fine; a page of them
+# reads generated. Apostrophes match curly quotes too.
+tokens:
+  - ", so (?:the|a|an|every|each|its|their|any|these|those) (?:(?!(?:is|are|has|have|does|do|was|were|will|can|must|may|should|might|would|could|this|that|its|always|unless|less|across|thus|perhaps|plus|minus|towards|versus|as|whereas|yes|us|his|of|to|in|on|for|with|from|at|by|per|and|or|but|not)\\b)[a-z'’-]+ ){0,2}(?!(?:is|are|has|have|does|do|was|were|will|can|must|may|should|might|would|could|this|that|its|always|unless|less|across|thus|perhaps|plus|minus|towards|versus|as|whereas|yes|us|his|of|to|in|on|for|with|from|at|by|per|and|or|but|not)\\b)(?![a-z]+(?:ous|ss|ics|sis|ness)\\b)[a-z]+s\\b(?!-)(?! (?:are|were|have|had|will|would|can|could|must|may|might|should|do|don['’]t|aren['’]t|weren['’]t|haven['’]t|won['’]t|cannot|need|also|then|that|which|who|and|or|of)\\b)"

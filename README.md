@@ -75,8 +75,9 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 ## AIPatterns rules
 
 Calibrated against pre-AI posts on ben.balter.com, so they fire on AI tells
-rather than on Ben's deliberate voice. `DisguiseMetaphors`, `EmphaticItalics`,
-`FalseExclusivity`, `LabelAndExplain`, and `MicDrop` are curated subsets of
+rather than on Ben's deliberate voice. `ConsequenceClause`, `DisguiseMetaphors`,
+`EmphaticItalics`, `FalseExclusivity`, `LabelAndExplain`, and `MicDrop`, plus
+`ClippedNegation`'s "No setup required." token, are curated subsets of
 [vale-ai-tells](https://github.com/tbhb/vale-ai-tells) rules (MIT), keeping only
 the patterns that are near zero in Ben's pre-2023 posts. `ClippedNegation`,
 `ShadowBoxing`, and `ThePart` come from patterns in
@@ -88,8 +89,9 @@ the patterns that are near zero in Ben's pre-2023 posts. `ClippedNegation`,
 | `Antithesis` | suggestion | "It's not X, it's Y" constructions. |
 | `Aphorisms` | suggestion | Formulaic aphorisms in place of a concrete claim. |
 | `ChatbotArtifacts` | error | Chatbot leftovers ("I hope this helps", "Certainly!"). |
-| `ClippedNegation` | suggestion | Clipped "not X" tails (", no guessing.", ", no babysitting."). |
+| `ClippedNegation` | suggestion | Clipped "not X" tails (", no guessing.") and "No setup required." fragments. |
 | `ConfidenceOpeners` | warning | Sentences that open by announcing they matter ("Notably,", "Importantly,", "The truth is"). |
+| `ConsequenceClause` | suggestion | ", so" clauses that draw the conclusion for the reader ("…, so the version pins itself"). |
 | `DisguiseMetaphors` | warning | One thing "dressed up as" or "in a trench coat" as another. |
 | `DodgingIs` | warning | Fancy stand-ins for "is" or "has" ("serves as", "stands as", "boasts"). |
 | `EmDash` | warning | Em dashes. En dashes for ranges are fine. |

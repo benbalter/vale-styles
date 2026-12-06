@@ -1,0 +1,5 @@
+$ cdf ${REPO}/fixtures/AIPatterns.ConsequenceClause
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:34:AIPatterns.ConsequenceClause:', so the version pins' draws the conclusion for the reader. End the sentence at the comma and state the effect as its own claim.
+test.md:5:33:AIPatterns.ConsequenceClause:', so a rename fails' draws the conclusion for the reader. End the sentence at the comma and state the effect as its own claim.
+test.md:7:29:AIPatterns.ConsequenceClause:', so every draft gets' draws the conclusion for the reader. End the sentence at the comma and state the effect as its own claim.

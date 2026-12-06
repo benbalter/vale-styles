@@ -7,5 +7,12 @@ nonword: true
 # From blader/humanizer (MIT) §1: "The options come from the selected item,
 # no guessing." Antithesis needs both halves, so it misses this short form.
 # Limited to the stock nouns; "no exceptions" and "no refunds" are real terms.
+#
+# The second token is the elliptical "No setup required." fragment, adapted
+# from tbhb/vale-ai-tells NegatedSubject (MIT, see LICENSE-vale-ai-tells):
+# the reassurance register of a marketing page. Sentence-initial only, and
+# "No longer needed" and "No more than" stay out. In Ben's posts: 0.01 per
+# 1,000 words before 2022-12 ("No additional setup necessary."), 0.10 after.
 tokens:
   - ', no (?:guessing|guesswork|surprises|magic|fuss|hassle|friction|boilerplate|ceremony|babysitting|hand-holding|extra steps)[.!]'
+  - '(?:^|(?<=[.!?]\s))No (?!longer\b|more\b|one\b)(?:[\w-]+ ){1,2}(?:required|needed|necessary)[.!]'
