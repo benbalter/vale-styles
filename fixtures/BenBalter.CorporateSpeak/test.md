@@ -134,19 +134,19 @@ The front-runner said the old data is fair game.
 
 Let's ideate, then socialize the proposal and sync up on net new work.
 
-She's my thought partner on the flywheel.
+She's betting on the flywheel.
 
 Cover your bases with a single pane of glass for strategic alignment.
 
 It's a needle-moving idea, so put a pin in it and pre-wire the vote.
 
-Wordsmith the memo, upskill the team, and list the key takeaways.
+Wordsmith the memo and upskill the team.
 
 Find the quick wins before you peel the onion.
 
 The VP gave us air cover. Going forward, we'll incentivize core competencies.
 
-Reach out once you bake in the tests. The tests are baked into the build.
+Reach out once the tests pass.
 
 The human capital team is dogfooding the app so we can level up and fail fast.
 
@@ -154,7 +154,7 @@ The plan is operationalized.
 
 ## Leave alone
 
-Bake the bread in the oven.
+She's my thought partner. Bake in the tests; list the key takeaways.
 
 She reached for the shelf. The game went on going forward and back.
 
