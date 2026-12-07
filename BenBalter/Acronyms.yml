@@ -59,6 +59,12 @@ exceptions:
   - WWW
   - XML
   - YAML
+  - AWS
+  - CDN
+  - CRM
+  - ISP
+  - RSS
+  - SEO
   - DOCX
   - DOM
   - DPI
@@ -89,6 +95,7 @@ exceptions:
   - CTO
   - HR
   - IT
+  - HQ
   - VP
   - SVP
   - MVP

@@ -5,8 +5,9 @@ level: warning
 scope: heading
 match: $sentence
 # Numbered and lettered headings ("3. Ship it", "B. The contract") start
-# after the marker.
-prefix: '^(?:\d+|[A-Za-z]|[ivxIVX]+)\.\s+'
+# after the marker, and a short label before a colon ("Bonus: Overcompensate
+# for tone") starts its own sentence, as Microsoft.HeadingColons expects.
+prefix: '^(?:(?:\d+|[A-Za-z]|[ivxIVX]+)\.\s+)?(?:[^:]{1,30}:\s+)?'
 # Proper nouns that turn up in headings. A project's Vale vocabulary adds
 # its own.
 exceptions:

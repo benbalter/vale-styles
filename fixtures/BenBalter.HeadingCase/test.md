@@ -6,6 +6,8 @@
 
 ## 3. Plan Your Next Steps
 
+## The router: Pick The Right One
+
 # Leave alone
 
 ## Content is king
@@ -21,6 +23,8 @@
 ## From async to AI-augmented
 
 ## Set up Home Assistant
+
+## Bonus: Overcompensate for tone
 
 Paragraph Text With Capitals Isn't A Heading.
 

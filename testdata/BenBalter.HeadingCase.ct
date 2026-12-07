@@ -3,5 +3,6 @@ $ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
 test.md:3:4:BenBalter.HeadingCase:'Content Is King' should be in sentence case: capitalize only the first word and proper nouns.
 test.md:5:4:BenBalter.HeadingCase:'Bad for Business' should be in sentence case: capitalize only the first word and proper nouns.
 test.md:7:4:BenBalter.HeadingCase:'3. Plan Your Next Steps' should be in sentence case: capitalize only the first word and proper nouns.
-test.md:29:4:BenBalter.HeadingCase:'@mentions' should be in sentence case: capitalize only the first word and proper nouns.
-test.md:31:4:BenBalter.HeadingCase:'Climbing Cringe Mountain' should be in sentence case: capitalize only the first word and proper nouns.
+test.md:9:4:BenBalter.HeadingCase:'The router: Pick The Right One' should be in sentence case: capitalize only the first word and proper nouns.
+test.md:33:4:BenBalter.HeadingCase:'@mentions' should be in sentence case: capitalize only the first word and proper nouns.
+test.md:35:4:BenBalter.HeadingCase:'Climbing Cringe Mountain' should be in sentence case: capitalize only the first word and proper nouns.
