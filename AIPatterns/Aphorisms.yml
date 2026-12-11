@@ -11,6 +11,10 @@ tokens:
   - is the currency of
   - is the backbone of
   - is the lifeblood of
+  # Stock brand comparisons: a fresh "X is the Y of Z" is fine, but these fit
+  # any product, so they say nothing about this one.
+  - the (?:Uber|Netflix|Airbnb|Tinder|Spotify) (?:of|for)
+  - the Swiss Army knife of
   # Manufactured-emphasis openers
   - make no mistake
   - let['’]s be clear
