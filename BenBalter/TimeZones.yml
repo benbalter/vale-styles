@@ -1,10 +1,11 @@
 extends: existence
 # A clock time means a different moment in every reader's zone. Skips ISO
 # timestamps (2026-11-01T14:30), seconds (14:30:00), and times already
-# followed by a zone or offset (2:45 PM ET, 14:30Z, 14:30-04:00).
+# followed by a zone or offset (2:45 PM ET, 14:30Z, 14:30-04:00), including
+# a range's start (9:00–10:00 AM ET).
 message: "Give '%s' a time zone or offset ('2:45 PM ET', '14:30-04:00')."
 link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/TimeZones.yml
 level: warning
 nonword: true
 tokens:
-  - '(?<![\dT:.+-])(?:[01]?\d|2[0-3]):[0-5]\d(?:\s?[AaPp](?:\.[Mm]\.|[Mm]\b))?(?![\d:])(?!\s?(?:[AaPp]\.?[Mm]\.?)?\s?(?:[A-Z]{1,4}T\b|UTC|GMT|Z\b|[+-]\d{2}:?\d{2}|Eastern|Pacific|Central|Mountain))'
+  - '(?<![\dT:.+–-])(?:[01]?\d|2[0-3]):[0-5]\d(?:\s?[AaPp](?:\.[Mm]\.|[Mm]\b))?(?![\d:])(?!(?:\s?[–-]\s?\d{1,2}:\d{2})?\s?(?:[AaPp]\.?[Mm]\.?)?\s?(?:[A-Z]{1,4}T\b|UTC|GMT|Z\b|[+-]\d{2}:?\d{2}|Eastern|Pacific|Central|Mountain))'
