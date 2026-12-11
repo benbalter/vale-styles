@@ -1,0 +1,10 @@
+extends: sequence
+# "the ask", "a big ask", "two asks": a determiner, adjective, or number,
+# then "ask" tagged as a noun, so "people ask" and "they all ask" pass.
+message: '"Ask" is a verb. Say "request" or "question" instead of using it as a noun.'
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/AskNoun.yml
+level: warning
+tokens:
+  - tag: DT|PRP\$|JJ|JJS|CD
+  - pattern: asks?
+    tag: NN|NNS

@@ -1,0 +1,10 @@
+$ cdf ${REPO}/fixtures/BenBalter.AskNoun
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:5:1:BenBalter.AskNoun:"Ask" is a verb. Say "request" or "question" instead of using it as a noun.
+test.md:7:8:BenBalter.AskNoun:"Ask" is a verb. Say "request" or "question" instead of using it as a noun.
+test.md:9:10:BenBalter.AskNoun:"Ask" is a verb. Say "request" or "question" instead of using it as a noun.
+test.md:11:8:BenBalter.AskNoun:"Ask" is a verb. Say "request" or "question" instead of using it as a noun.
+test.md:13:1:BenBalter.AskNoun:"Ask" is a verb. Say "request" or "question" instead of using it as a noun.
+test.md:15:5:BenBalter.AskNoun:"Ask" is a verb. Say "request" or "question" instead of using it as a noun.
+test.md:17:13:BenBalter.AskNoun:"Ask" is a verb. Say "request" or "question" instead of using it as a noun.
+test.md:19:1:BenBalter.AskNoun:"Ask" is a verb. Say "request" or "question" instead of using it as a noun.

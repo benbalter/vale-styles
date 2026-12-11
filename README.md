@@ -54,6 +54,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | --- | --- | --- |
 | `Acronyms` | warning | Acronyms with no expansion in the file ("ROI" with no "return on investment (ROI)"). Common ones like URL and API pass, and a project's Vale vocabulary adds its own. |
 | `AltText` | warning | Images with no alt text (`![](…)`). |
+| `AskNoun` | warning | "Ask" used as a noun ("the ask", "a big ask", "two asks"). "Ask" is a verb; say "request" or "question". |
 | `Assumptive` | warning | Reader-condescending throat-clearing ("simply", "of course", "needless to say"). |
 | `AvoidJargon` | warning | Jargon with a plainer substitute. |
 | `BoldHeadings` | warning | A short bold line standing in for a heading, which screen readers can't navigate to. |
