@@ -65,17 +65,21 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | `CorporateSpeak` | warning | Corporate-speak and idioms that don't translate ("circle back", "drop the ball", "boil the ocean"). |
 | `CulturalInclusion` | warning | Non-inclusive language, with inclusive alternatives. |
 | `DashStandIns` | warning | A double hyphen or spaced hyphen (" -- ", " - ") standing in for a dash. |
+| `EditHistory` | suggestion | Docs that narrate their own edits ("now covers", "per your feedback", "the table is gone") instead of reading in their final state. |
 | `FillerWords` | warning | Filler that adds no meaning. |
 | `HeadingCase` | warning | Title Case Headings, where sentence case ("Content is king") reads easier. Common product names pass, and a project's Vale vocabulary adds its own. |
 | `HyphenatedAdverbs` | warning | Unneeded hyphens after `-ly` adverbs. |
 | `MeaningfulLinkWords` | warning | Non-descriptive link text ("click here", "here", "read more"). |
+| `MonthNameDates` | warning | Dates with a month name ("June 5, 2026", "August 2026") where ISO 8601 ("2026-06-05", "2026-08") reads the same everywhere and sorts. |
 | `NumericDates` | suggestion | All-numeric dates ("6/5/2026") that read differently across regions. |
 | `OfChains` | suggestion | Chains of "of" phrases ("the optimization of the process of onboarding"). |
 | `OpenSource` | warning | Hyphenated "open-source", which stays two words even before a noun. |
 | `OxfordComma` | warning | Missing serial comma in lists of three or more. |
 | `Redundancy` | suggestion | Wordy phrases with a shorter form ("in order to", "the vast majority of"). |
 | `SentanceSpacing` | warning | Double spaces between sentences. |
+| `SoloWe` | suggestion | "How we tested" and "we fixed" in work one person did, which should say "I". |
 | `Terms` | warning | Product names spelled wrong ("Github", "Javascript", "Wordpress"). |
+| `TimeZones` | warning | Clock times with no time zone or offset ("2:45 PM", "14:30"). ISO timestamps and times with a zone pass. |
 | `ThinSections` | suggestion | A heading over a section of under 25 words, where a heading adds structure the content doesn't need. |
 | `So` | warning | Sentences that open with "so". |
 

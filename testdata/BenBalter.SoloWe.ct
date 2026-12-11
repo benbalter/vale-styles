@@ -1,0 +1,7 @@
+$ cdf ${REPO}/fixtures/BenBalter.SoloWe
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:5:1:BenBalter.SoloWe:'How we tested': if you did this alone, say 'I'.
+test.md:7:1:BenBalter.SoloWe:'What we changed': if you did this alone, say 'I'.
+test.md:9:1:BenBalter.SoloWe:'We added': if you did this alone, say 'I'.
+test.md:11:1:BenBalter.SoloWe:'We've fixed': if you did this alone, say 'I'.
+test.md:25:54:BenBalter.SoloWe:'we fixed': if you did this alone, say 'I'.

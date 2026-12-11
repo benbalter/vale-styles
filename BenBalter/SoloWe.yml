@@ -1,0 +1,10 @@
+extends: existence
+# Work under Ben's name is first person singular: "we" credits a coauthor or
+# invents a team. A real group can still say "we", so this is a suggestion.
+message: "'%s': if you did this alone, say 'I'."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/SoloWe.yml
+ignorecase: true
+level: suggestion
+tokens:
+  - (?:how|what|why) we (?:tested|changed|fixed|built|verified)
+  - we(?:['’]ve)? (?:added|fixed|bumped|refactored|tested|verified)

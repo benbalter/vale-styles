@@ -1,5 +1,5 @@
 extends: existence
-message: "'%s' reads differently across regions. Write ISO 8601 ('2026-06-05') in technical text, or the month name ('June 5, 2026') in prose."
+message: "'%s' reads differently across regions. Write ISO 8601 ('2026-06-05')."
 link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/NumericDates.yml
 level: suggestion
 nonword: true

@@ -1,0 +1,9 @@
+$ cdf ${REPO}/fixtures/BenBalter.EditHistory
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:5:11:BenBalter.EditHistory:'now covers' narrates the edit history. Write the doc as if it always said this, and put the story in the commit message.
+test.md:7:15:BenBalter.EditHistory:'updated to reflect' narrates the edit history. Write the doc as if it always said this, and put the story in the commit message.
+test.md:9:1:BenBalter.EditHistory:'Per your feedback' narrates the edit history. Write the doc as if it always said this, and put the story in the commit message.
+test.md:11:10:BenBalter.EditHistory:'no longer mentions' narrates the edit history. Write the doc as if it always said this, and put the story in the commit message.
+test.md:13:14:BenBalter.EditHistory:'has been rewritten' narrates the edit history. Write the doc as if it always said this, and put the story in the commit message.
+test.md:15:16:BenBalter.EditHistory:'table is gone' narrates the edit history. Write the doc as if it always said this, and put the story in the commit message.
+test.md:17:1:BenBalter.EditHistory:'I've cut' narrates the edit history. Write the doc as if it always said this, and put the story in the commit message.

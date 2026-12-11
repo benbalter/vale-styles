@@ -1,0 +1,5 @@
+$ cdf ${REPO}/fixtures/BenBalter.TimeZones
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:5:23:BenBalter.TimeZones:Give '2:45 PM' a time zone or offset ('2:45 PM ET', '14:30-04:00').
+test.md:7:28:BenBalter.TimeZones:Give '14:30' a time zone or offset ('2:45 PM ET', '14:30-04:00').
+test.md:9:15:BenBalter.TimeZones:Give '9:00 a.m.' a time zone or offset ('2:45 PM ET', '14:30-04:00').

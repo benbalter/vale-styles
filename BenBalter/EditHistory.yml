@@ -1,0 +1,16 @@
+extends: existence
+# Deliverables read in their final state: a first-time reader never saw the
+# earlier draft. Release notes and status updates report change on purpose,
+# so this is a suggestion, not a warning.
+message: "'%s' narrates the edit history. Write the doc as if it always said this, and put the story in the commit message."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/EditHistory.yml
+ignorecase: true
+level: suggestion
+tokens:
+  - now (?:covers|includes|mentions|says|reads)
+  - updated to (?:say|include|reflect|cover|mention)
+  - per (?:your |the )?feedback
+  - no longer (?:includes|covers|mentions|says)
+  - has been (?:revised|rewritten|reworded)
+  - (?:table|section|paragraph|list|heading) is (?:gone|removed)
+  - I['’]ve (?:removed|cut|dropped|rewritten|reworded)
