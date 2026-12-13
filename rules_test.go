@@ -25,6 +25,35 @@ type rule struct {
 	Tokens     stringTokens      `yaml:"tokens"`
 	Raw        []string          `yaml:"raw"`
 	Swap       map[string]string `yaml:"swap"`
+	Exceptions []string          `yaml:"exceptions"`
+}
+
+// technicalVocab is the opt-in vocabulary of acronyms technical readers know.
+// BenBalter.Acronyms' own exceptions hold the ones everyone knows.
+const technicalVocab = "BenBalterConfig/styles/config/vocabularies/BenBalterTechnical/accept.txt"
+
+// Each acronym belongs to one tier, so there's one place to add or move it.
+func TestAcronymTiersDontOverlap(t *testing.T) {
+	data, err := os.ReadFile(technicalVocab)
+	if err != nil {
+		t.Fatal(err)
+	}
+	vocab := map[string]bool{}
+	for _, term := range strings.Fields(string(data)) {
+		vocab[term] = true
+	}
+	for _, r := range loadRules(t) {
+		if r.ID != "BenBalter.Acronyms" {
+			continue
+		}
+		for _, e := range r.Exceptions {
+			if vocab[e] {
+				t.Errorf("%s is in both BenBalter.Acronyms' exceptions and %s; keep it in one", e, technicalVocab)
+			}
+		}
+		return
+	}
+	t.Fatal("BenBalter.Acronyms not found")
 }
 
 // stringTokens keeps a rule's string tokens and skips a sequence rule's

@@ -11,6 +11,7 @@ import (
 	"os/exec"
 	"path/filepath"
 	"regexp"
+	"strings"
 	"testing"
 )
 
@@ -50,17 +51,26 @@ func zipDir(t *testing.T, dir string) []byte {
 // which matters because it would break linting for every consumer.
 func lintAsConsumer(t *testing.T, packages, basedOn, extra, doc string) (map[string]bool, string) {
 	t.Helper()
-	pkg := zipDir(t, "BenBalterConfig")
+	// Serves this repository's style folders by name, so a consumer can list
+	// LOCAL/BenBalter.zip in packages alongside the config package.
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		w.Write(pkg)
+		w.Write(zipDir(t, strings.TrimSuffix(strings.TrimPrefix(r.URL.Path, "/"), ".zip")))
 	}))
 	defer srv.Close()
 
 	dir := t.TempDir()
+	packages = strings.ReplaceAll(packages, "LOCAL", srv.URL)
 	if packages != "" {
 		packages += ", "
 	}
-	cfg := "StylesPath = styles\nPackages = " + packages + srv.URL + "/BenBalterConfig.zip\n\n" +
+	// A Vocab under [*.md] syncs but never reaches a rule's exceptions (Vale
+	// 3.31), so a Vocab line in extra goes above the section, where consumers
+	// put it.
+	core := ""
+	if strings.HasPrefix(extra, "Vocab") {
+		core, extra = extra, ""
+	}
+	cfg := "StylesPath = styles\n" + core + "Packages = " + packages + srv.URL + "/BenBalterConfig.zip\n\n" +
 		"[*.md]\nBasedOnStyles = " + basedOn + "\n" + extra
 	for name, body := range map[string]string{".vale.ini": cfg, "doc.md": doc} {
 		if err := os.WriteFile(filepath.Join(dir, name), []byte(body), 0o644); err != nil {
@@ -122,6 +132,20 @@ func TestConfigPackage(t *testing.T) {
 
 // TestConfigPackageWithoutItsStyles covers a consumer that loads none of the
 // styles the package configures: Vale has to load the config anyway.
+// The package ships the BenBalterTechnical vocabulary but doesn't turn it on:
+// on the blog, an undefined "SLA" still needs a tooltip entry.
+func TestConfigPackageTechnicalVocab(t *testing.T) {
+	doc := "The SLA held.\n"
+	got, _ := lintAsConsumer(t, "LOCAL/BenBalter.zip", "BenBalter", "", doc)
+	if !got["BenBalter.Acronyms"] {
+		t.Errorf("SLA passed BenBalter.Acronyms without the vocabulary, so the package turned it on (got %v)", got)
+	}
+	got, _ = lintAsConsumer(t, "LOCAL/BenBalter.zip", "BenBalter", "Vocab = BenBalterTechnical\n", doc)
+	if got["BenBalter.Acronyms"] {
+		t.Errorf("SLA still fails BenBalter.Acronyms with Vocab = BenBalterTechnical (got %v)", got)
+	}
+}
+
 func TestConfigPackageWithoutItsStyles(t *testing.T) {
 	lintAsConsumer(t, "", "Vale", "", "Plain prose.\n")
 }

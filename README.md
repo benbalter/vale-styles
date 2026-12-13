@@ -48,6 +48,23 @@ Then `vale sync` to download it and `vale <files>` to lint. Override any rule's
 severity (or turn it off) in your own `.vale.ini`. For example,
 `BenBalter.Buzzwords = error` makes buzzwords block.
 
+### Shared acronyms
+
+`BenBalter.Acronyms` skips acronyms every reader knows (URL, CEO, PDF); they're
+the `exceptions` in [`Acronyms.yml`](BenBalter/Acronyms.yml). `BenBalterConfig`
+also ships a `BenBalterTechnical` vocabulary of acronyms technical readers know
+(PR, CI, SLA), off by default. Turn it on with a top-level line in `.vale.ini`:
+
+```ini
+Vocab = BenBalterTechnical
+```
+
+Leave it off where readers need every piece of jargon defined, like a blog that
+gives each one a tooltip. To add an acronym, put it in one tier:
+`Acronyms.yml` if everyone knows it, or
+[`accept.txt`](BenBalterConfig/styles/config/vocabularies/BenBalterTechnical/accept.txt)
+if only technical readers do. A test fails if it's in both.
+
 ## Rules
 
 | Rule | Level | Flags |

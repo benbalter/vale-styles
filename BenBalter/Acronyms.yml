@@ -10,9 +10,11 @@ ignorecase: false
 first: '\b[A-Z]{2,5}(?=(?:s|[''’]s)?\b)'
 second: '(?:(?:\b[A-Za-z][\w''’-]*[- ]){1,8}\((?<a>[A-Z]{2,5})s?\))|(?:\b(?<a>[A-Z]{2,5})s? \([A-Za-z][\w''’-]*(?:[- ][\w''’-]+){0,8}\))'
 # Acronyms every reader knows, from the blog glossary's "assumed to know"
-# list and the most common bare acronyms in Ben's posts. Anything narrower
-# (PR, CI, OKR) belongs in the consumer's own vocabulary: Vale adds a
-# project's accept.txt to these exceptions.
+# list and the most common bare acronyms in Ben's posts. Ones only technical
+# readers know (PR, CI, OKR) live in the BenBalterTechnical vocabulary that
+# BenBalterConfig ships; a repo turns it on with a top-level
+# `Vocab = BenBalterTechnical`, and Vale adds its accept.txt to these
+# exceptions. TestAcronymTiersDontOverlap keeps each acronym in one place.
 exceptions:
   # Web and computing
   - AI
