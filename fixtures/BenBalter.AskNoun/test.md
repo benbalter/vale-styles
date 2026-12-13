@@ -46,6 +46,8 @@ You may ask your manager.
 
 They all ask the same thing.
 
-## Known false positives
-
 Of her eight comments, three ask for clarity.
+
+## Known misses
+
+Her ask was clear.

@@ -1,10 +1,17 @@
-extends: sequence
-# "the ask", "a big ask", "two asks": a determiner, adjective, or number,
-# then "ask" tagged as a noun, so "people ask" and "they all ask" pass.
-message: '"Ask" is a verb. Say "request" or "question" instead of using it as a noun.'
+extends: existence
+# "the ask", "a big ask", "two asks": "ask" after a word that only comes
+# before a noun, so "people ask" and "they all ask" pass. This was a
+# sequence rule on Vale's part-of-speech tags until prose v3.3.8 (Vale
+# 3.31) started tagging every "ask" as a verb; a word list works the same
+# on every Vale release. "Her" is left out: "hear her ask" is a verb.
+# Optional groups use \s, since a literal space inside one never matches.
+message: "'%s' uses \"ask\" as a noun. Say \"request\" or \"question\" instead."
 link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/AskNoun.yml
+ignorecase: true
 level: warning
 tokens:
-  - tag: DT|PRP\$|JJ|JJS|CD
-  - pattern: asks?
-    tag: NN|NNS
+  # "One" takes only the singular: "no one asks" is a verb.
+  - '\bone(?:\s(?:big|small|main|key|open|final|last|more|specific))? ask\b'
+  - '(?:the|an?|this|these|my|your|our|their|his|its)(?:\s(?:big|bigger|biggest|small|huge|main|key|only|real|open|final|first|last|top|specific|initial|original|clear|simple|reasonable))? asks?\b'
+  # Plural only: "three ask for clarity" is a verb.
+  - '(?:two|three|four|five|six|several|many|few|multiple|other|more|those)(?:\s(?:big|small|main|key|open|specific|reasonable))? asks\b'
