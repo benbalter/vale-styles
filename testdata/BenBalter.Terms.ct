@@ -3,3 +3,8 @@ $ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
 test.md:3:21:BenBalter.Terms:Use 'GitHub' instead of 'Github'.
 test.md:5:15:BenBalter.Terms:Use 'WordPress' instead of 'Wordpress'.
 test.md:5:34:BenBalter.Terms:Use 'JavaScript' instead of 'Javascript'.
+test.md:7:27:BenBalter.Terms:Use 'Gmail' instead of 'GMail'.
+test.md:7:55:BenBalter.Terms:Use 'VS Code' instead of 'VSCode'.
+test.md:9:5:BenBalter.Terms:Use 'iPad' instead of 'Ipad'.
+test.md:9:24:BenBalter.Terms:Use 'Wi-Fi' instead of 'Wifi'.
+test.md:9:38:BenBalter.Terms:Use 'Cloudflare' instead of 'CloudFlare'.
