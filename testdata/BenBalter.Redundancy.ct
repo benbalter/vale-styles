@@ -9,3 +9,5 @@ test.md:13:8:BenBalter.Redundancy:'perform a review of' is wordy. Use 'review'.
 test.md:15:9:BenBalter.Redundancy:'perform an evaluation of' is wordy. Use 'evaluate'.
 test.md:17:7:BenBalter.Redundancy:'conduct an assessment of' is wordy. Use 'assess'.
 test.md:19:12:BenBalter.Redundancy:'conduct an investigation into' is wordy. Use 'investigate'.
+test.md:21:1:BenBalter.Redundancy:'With regard to' is wordy. Use 'about'.
+test.md:23:1:BenBalter.Redundancy:'With regards to' is wordy. Use 'about'.

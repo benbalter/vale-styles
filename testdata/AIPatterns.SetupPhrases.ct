@@ -4,4 +4,6 @@ test.md:3:1:AIPatterns.SetupPhrases:'When it comes to' is a setup phrase. Get to
 test.md:5:1:AIPatterns.SetupPhrases:'In today's' is a setup phrase. Get to the point.
 test.md:7:1:AIPatterns.SetupPhrases:'At its core' is a setup phrase. Get to the point.
 test.md:9:1:AIPatterns.SetupPhrases:'Rest assured' is a setup phrase. Get to the point.
-test.md:19:1:AIPatterns.SetupPhrases:'In today’s' is a setup phrase. Get to the point.
+test.md:11:1:AIPatterns.SetupPhrases:'In the age of' is a setup phrase. Get to the point.
+test.md:13:1:AIPatterns.SetupPhrases:'In this article' is a setup phrase. Get to the point.
+test.md:25:1:AIPatterns.SetupPhrases:'In today’s' is a setup phrase. Get to the point.

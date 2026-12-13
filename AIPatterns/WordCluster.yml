@@ -6,5 +6,8 @@ scope: paragraph
 max: 2
 # The writing-style guide's "fine alone but not in a cluster" list, which
 # was a hand check. Robust and seamless are left out: BenBalter.Buzzwords
-# flags them on every use.
-token: '(?i)\b(?:empower(?:s|ed|ing|ment)?|foster(?:s|ed|ing)?|facilitat(?:e|es|ed|ing)|comprehensive|harness(?:es|ed|ing)?|navigat(?:e|es|ed|ing)|crucial|actionable|showcas(?:e|es|ed|ing)|embark(?:s|ed|ing)?|reimagin(?:e|es|ed|ing)|vibrant|impactful|endeavou?rs?)\b'
+# flags them on every use. Landscape, elevate, unlock, streamline, and
+# transformative were a hand check too; they go here, not in Vocabulary,
+# because Ben used each a few times before 2022-12 (streamline about 0.06
+# per 1,000 words, transformative as the fair-use term).
+token: '(?i)\b(?:empower(?:s|ed|ing|ment)?|foster(?:s|ed|ing)?|facilitat(?:e|es|ed|ing)|comprehensive|harness(?:es|ed|ing)?|navigat(?:e|es|ed|ing)|crucial|actionable|showcas(?:e|es|ed|ing)|embark(?:s|ed|ing)?|reimagin(?:e|es|ed|ing)|vibrant|impactful|endeavou?rs?|landscapes?|elevat(?:e|es|ed|ing)|unlock(?:s|ed|ing)?|streamlin(?:e|es|ed|ing)|transformative)\b'

@@ -18,6 +18,10 @@ We'll conduct an assessment of the risks.
 
 Legal will conduct an investigation into the leak.
 
+With regard to the budget, we're fine.
+
+With regards to the launch, it slipped.
+
 ## Leave alone
 
 We refactored to ship faster.
@@ -27,3 +31,5 @@ The order of operations matters.
 Most users never log in.
 
 The analysis of the logs took an hour.
+
+Give my regards to the team.
