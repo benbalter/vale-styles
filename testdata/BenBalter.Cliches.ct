@@ -3,4 +3,9 @@ $ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
 test.md:3:23:BenBalter.Cliches:Try to avoid using clichés like 'eleventh hour'.
 test.md:5:20:BenBalter.Cliches:Try to avoid using clichés like 'dime a dozen'.
 test.md:7:1:BenBalter.Cliches:Try to avoid using clichés like 'In a nutshell'.
-test.md:17:22:BenBalter.Cliches:Try to avoid using clichés like 'all in a day’s work'.
+test.md:9:33:BenBalter.Cliches:Try to avoid using clichés like 'reinventing the wheel'.
+test.md:11:18:BenBalter.Cliches:Try to avoid using clichés like 'moving target'.
+test.md:11:56:BenBalter.Cliches:Try to avoid using clichés like 'up in the air'.
+test.md:23:21:BenBalter.Cliches:Try to avoid using clichés like 'heavy lifting'.
+test.md:27:22:BenBalter.Cliches:Try to avoid using clichés like 'all in a day’s work'.
+test.md:29:1:BenBalter.Cliches:Try to avoid using clichés like 'It’s no secret that'.
