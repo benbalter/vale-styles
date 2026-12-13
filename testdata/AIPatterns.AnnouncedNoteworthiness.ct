@@ -1,0 +1,5 @@
+$ cdf ${REPO}/fixtures/AIPatterns.AnnouncedNoteworthiness
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:6:AIPatterns.AnnouncedNoteworthiness:'worth saying' announces that the point matters. Cut the announcement and make the point.
+test.md:5:8:AIPatterns.AnnouncedNoteworthiness:'why this matters' announces that the point matters. Cut the announcement and make the point.
+test.md:7:1:AIPatterns.AnnouncedNoteworthiness:'I should flag that' announces that the point matters. Cut the announcement and make the point.

@@ -68,6 +68,7 @@ severity (or turn it off) in your own `.vale.ini`. For example,
 | `EditHistory` | suggestion | Docs that narrate their own edits ("now covers", "per your feedback", "the table is gone") instead of reading in their final state. |
 | `FillerWords` | warning | Filler that adds no meaning. |
 | `HeadingCase` | warning | Title Case Headings, where sentence case ("Content is king") reads easier. Common product names pass, and a project's Vale vocabulary adds its own. |
+| `HedgeCascade` | warning | Two hedges where one does ("could potentially", "may be able to"). |
 | `HyphenatedAdverbs` | warning | Unneeded hyphens after `-ly` adverbs. |
 | `MeaningfulLinkWords` | warning | Non-descriptive link text ("click here", "here", "read more"). |
 | `MonthNameDates` | warning | Dates with a month name ("June 5, 2026", "August 2026") where ISO 8601 ("2026-06-05", "2026-08") reads the same everywhere and sorts. |
@@ -92,13 +93,19 @@ rather than on Ben's deliberate voice. `ConsequenceClause`, `DisguiseMetaphors`,
 [vale-ai-tells](https://github.com/tbhb/vale-ai-tells) rules (MIT), keeping only
 the patterns that are near zero in Ben's pre-2023 posts. `ClippedNegation`,
 `ShadowBoxing`, and `ThePart` come from patterns in
-[humanizer](https://github.com/blader/humanizer) (MIT).
+[humanizer](https://github.com/blader/humanizer) (MIT). `AnnouncedNoteworthiness`
+and `CadenceFragment` are subsets of [deslop](https://github.com/JMill/deslop)
+rules (MIT), as is `BenBalter.HedgeCascade`, and `NeverTag` comes from
+Krishna Sunkam's [vale-ai-tells](https://github.com/krishnasunkam/vale-ai-tells)
+(MIT).
 
 | Rule | Level | Flags |
 | --- | --- | --- |
 | `AITics` | error | Throat-clearing ("it's worth noting that", "as previously mentioned"). |
+| `AnnouncedNoteworthiness` | warning | Announcing that a point matters ("worth saying", "why this matters") instead of making it. |
 | `Antithesis` | suggestion | "It's not X, it's Y" constructions. |
 | `Aphorisms` | suggestion | Formulaic aphorisms in place of a concrete claim. |
+| `CadenceFragment` | warning | Emphasis fragments that restate the sentence before them ("That's the whole point.", "That's it. That's the…"). |
 | `ChatbotArtifacts` | error | Chatbot leftovers ("I hope this helps", "Certainly!"). |
 | `ClippedNegation` | suggestion | Clipped "not X" tails (", no guessing.") and "No setup required." fragments. |
 | `ConfidenceOpeners` | warning | Sentences that open by announcing they matter ("Notably,", "Importantly,", "The truth is"). |
@@ -118,6 +125,7 @@ the patterns that are near zero in Ben's pre-2023 posts. `ClippedNegation`,
 | `MetaCommentary` | error | "Let's dive into", "Let's explore". |
 | `MicDrop` | suggestion | Stock closers ("Full stop.", "And it shows."). |
 | `NegationList` | suggestion | Three negations in a row ("Not a framework. Not a library. Not a platform."). |
+| `NeverTag` | warning | Clipped "never X" tails (", never the whole channel"). |
 | `PerformativeEnthusiasm` | error | "Great question!", "Excellent point!". |
 | `PlainWords` | warning | Inflated words with plain substitutes. |
 | `Puffery` | warning | Importance puffery ("a pivotal moment", "plays a crucial role"). |

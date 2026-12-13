@@ -1,0 +1,15 @@
+extends: existence
+message: "'%s' is an emphasis fragment that restates the sentence before it. Cut it, or give the reason."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/CadenceFragment.yml
+ignorecase: true
+level: warning
+nonword: true
+# A subset of JMill/deslop CadenceFragment (MIT, see LICENSE-deslop): the
+# writing-style guide's "That's it. That's the whole thing." drumbeat. The
+# "And that's okay." and "Full stop." forms live in MicDrop, and "and that's
+# okay" in AITics, so the fragment here is sentence-initial only. In Ben's
+# posts: 0.03 per 1,000 words before 2022-12, 0.05 after.
+tokens:
+  - '\bThat[''’]s (?:the whole|the entire|exactly the) (?:point|idea|thing|tool|trick|story|job|argument|list|fix|system|premise)\b'
+  - '\bThat[''’]s it\. That[''’]s the\b'
+  - '(?:^|(?<=[.!?]\s))That[''’]s (?:fine|okay|OK|a good thing|not a bad thing)\.'

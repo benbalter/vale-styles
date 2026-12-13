@@ -1,0 +1,4 @@
+$ cdf ${REPO}/fixtures/AIPatterns.NeverTag
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:35:AIPatterns.NeverTag:', never tired' is a clipped "never X" tail. State the behavior once and stop.
+test.md:5:29:AIPatterns.NeverTag:', never the whole channel' is a clipped "never X" tail. State the behavior once and stop.

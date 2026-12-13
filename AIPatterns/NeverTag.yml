@@ -1,0 +1,12 @@
+extends: existence
+message: "'%s' is a clipped \"never X\" tail. State the behavior once and stop."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/NeverTag.yml
+ignorecase: true
+level: warning
+nonword: true
+# From krishnasunkam/vale-ai-tells NeverTag (MIT, see
+# LICENSE-krishnasunkam-vale-ai-tells): ClippedNegation's ", no guessing." with
+# "never" in place of "no". ", never to" stays out, since it's ordinary prose.
+# In Ben's posts: 0.01 per 1,000 words before 2022-12, 0.08 after.
+tokens:
+  - ',\s+never\s+(?:a\s+|an\s+|the\s+|as\s+)?(?:[^t\s][\w''’-]*|t[^o\s][\w''’-]*|to[\w''’-]+)(?:\s+[\w''’-]+){0,3}'

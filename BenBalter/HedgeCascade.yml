@@ -1,0 +1,18 @@
+extends: substitution
+message: "'%[2]s' stacks two hedges. Use '%[1]s'."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/HedgeCascade.yml
+ignorecase: true
+level: warning
+# From JMill/deslop HedgeCascade (MIT, see LICENSE-deslop). House style, not an
+# AI tell: Ben's posts used these about 0.08 times per 1,000 words before
+# 2022-12. "Is able to" lives in Redundancy.
+swap:
+  could potentially: could
+  may potentially: may
+  might potentially: might
+  can potentially: can
+  could possibly: could
+  might possibly: might
+  may be able to: might
+  could be able to: could
+  a bit of a: a

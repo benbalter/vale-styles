@@ -1,0 +1,15 @@
+extends: existence
+message: "'%s' announces that the point matters. Cut the announcement and make the point."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/AnnouncedNoteworthiness.yml
+ignorecase: true
+level: warning
+# A subset of JMill/deslop AnnouncedNoteworthiness (MIT, see LICENSE-deslop).
+# "It's worth noting that" lives in AITics and "the part worth saying" in
+# ThePart, so neither is here. In Ben's posts: 0.01 per 1,000 words before
+# 2022-12, 0.03 after.
+tokens:
+  - '(?<!\bpart (?:that[''’]s )?)worth (?:stating|naming|noticing|saying|spelling out|pausing on|dwelling on|separating|distinguishing|underlining|sitting with)'
+  - worth flagging that
+  - (?:I|we) should flag that
+  - worth being (?:precise|explicit|specific|concrete) (?:about|here)
+  - why (?:this|that|it) matters

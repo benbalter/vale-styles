@@ -1,0 +1,5 @@
+$ cdf ${REPO}/fixtures/BenBalter.HedgeCascade
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:12:BenBalter.HedgeCascade:'could potentially' stacks two hedges. Use 'could'.
+test.md:5:4:BenBalter.HedgeCascade:'may be able to' stacks two hedges. Use 'might'.
+test.md:7:8:BenBalter.HedgeCascade:'a bit of a' stacks two hedges. Use 'a'.
