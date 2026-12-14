@@ -10,7 +10,15 @@ It's the Uber for dog walking.
 
 This CLI is the Swiss Army knife of deploys.
 
+A roadmap nobody reads isn't a roadmap.
+
+A retro that's all wins isn't a retro.
+
+A plan without an owner isn't a plan.
+
 ## Leave alone
+
+A file that small isn't a problem for the cache.
 
 Imagine if we shipped a week early.
 
