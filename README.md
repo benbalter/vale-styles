@@ -98,6 +98,7 @@ if only technical readers do. A test fails if it's in both.
 | `SoloWe` | suggestion | "How we tested" and "we fixed" in work one person did, which should say "I". |
 | `Terms` | warning | Product names spelled wrong ("Github", "Javascript", "Wordpress"). |
 | `TimeZones` | warning | Clock times with no time zone or offset ("2:45 PM", "14:30"). ISO timestamps and times with a zone pass. |
+| `TimelineOpeners` | suggestion | Sentences that open on the calendar ("By October,", "By the end of the year,"), the walk-the-calendar shape that buries a recap's result. "In September" narration passes. |
 | `ThinSections` | suggestion | A heading over a section of under 25 words, where a heading adds structure the content doesn't need. |
 | `So` | warning | Sentences that open with "so". |
 

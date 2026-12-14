@@ -138,6 +138,10 @@ exceptions:
   - DVD
   - AM
   - PM
+  # Time zones, which TimeZones asks for ("2:45 PM ET")
+  - ET
+  - PT
+  - UTC
   - RGB
   # Roman numerals
   - II

@@ -1,0 +1,12 @@
+extends: existence
+message: "'%s' opens a sentence on the calendar. Lead with what's true now and what changed, and date only the sentence that needs it."
+link: https://github.com/benbalter/vale-styles/blob/main/BenBalter/TimelineOpeners.yml
+ignorecase: false
+level: suggestion
+scope: sentence
+# Only "By <month>": "In September" is ordinary narration in Ben's posts
+# (flat across eras in script/calibrate), while "By October… By November…"
+# is the walk-the-calendar recap shape.
+tokens:
+  - '^By (?:early |mid-|late )?(?:January|February|March|April|May|June|July|August|September|October|November|December|Q[1-4])\b'
+  - '^By the (?:start|middle|end) of the (?:year|quarter)\b'
