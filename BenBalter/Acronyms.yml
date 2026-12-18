@@ -6,8 +6,9 @@ scope: text
 ignorecase: false
 # An acronym needs its expansion somewhere in the same file, either order:
 # "return on investment (ROI)" or "ROI (return on investment)". "PRs" counts
-# as "PR". Vale checks that a definition exists, not that it comes first.
-first: '\b[A-Z]{2,5}(?=(?:s|[''’]s)?\b)'
+# as "PR". Capitals before a hyphen and digits ("INV-2041") are an ID, not
+# an acronym. Vale checks that a definition exists, not that it comes first.
+first: '\b[A-Z]{2,5}(?=(?:s|[''’]s)?\b)(?!-\d)'
 second: '(?:(?:\b[A-Za-z][\w''’-]*[- ]){1,8}\((?<a>[A-Z]{2,5})s?\))|(?:\b(?<a>[A-Z]{2,5})s? \([A-Za-z][\w''’-]*(?:[- ][\w''’-]+){0,8}\))'
 # Acronyms every reader knows, from the blog glossary's "assumed to know"
 # list and the most common bare acronyms in Ben's posts. Ones only technical
@@ -108,6 +109,7 @@ exceptions:
   - FYI
   - ASAP
   - DIY
+  - SKU
   - OK
   - TL
   - DR
@@ -117,6 +119,9 @@ exceptions:
   - UK
   - EU
   - DC
+  - VA
+  - MD
+  - NW
   - NY
   - NASA
   - FBI
@@ -143,6 +148,12 @@ exceptions:
   - PT
   - UTC
   - RGB
+  - HVAC
+  - AC
+  - EV
+  - PVC
+  - HOA
+  - IKEA
   # Roman numerals
   - II
   - III
