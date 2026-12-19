@@ -28,7 +28,7 @@ import (
 
 // sources maps each release zip to the cliché rules to take from it.
 var sources = map[string][]string{
-	"https://github.com/vale-cli/proselint/releases/download/v0.4.1/proselint.zip": {
+	"https://github.com/vale-cli/proselint/releases/download/v0.4.2/proselint.zip": {
 		"Cliches", "ClichesDiction", "ClichesGarner", "ClichesHell", "ClichesNested",
 	},
 	"https://github.com/vale-cli/write-good/releases/download/v0.5.2/write-good.zip": {"Cliches"},
