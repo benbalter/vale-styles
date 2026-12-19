@@ -31,7 +31,7 @@ var sources = map[string][]string{
 	"https://github.com/vale-cli/proselint/releases/download/v0.4.1/proselint.zip": {
 		"Cliches", "ClichesDiction", "ClichesGarner", "ClichesHell", "ClichesNested",
 	},
-	"https://github.com/vale-cli/write-good/releases/download/v0.5.1/write-good.zip": {"Cliches"},
+	"https://github.com/vale-cli/write-good/releases/download/v0.5.2/write-good.zip": {"Cliches"},
 }
 
 // house lists clichés neither upstream carries. They go through the same
