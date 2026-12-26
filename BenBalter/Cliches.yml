@@ -27,7 +27,7 @@ tokens:
   - air your dirty laundry
   - alas and alack
   - all fun and games
-  - all hell broke loose
+  - all hell broke loose\b
   - all in a day['’]s work
   - all talk, no action
   - all things being equal

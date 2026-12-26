@@ -28,18 +28,19 @@ import (
 
 // sources maps each release zip to the cliché rules to take from it.
 var sources = map[string][]string{
-	"https://github.com/vale-cli/proselint/releases/download/v0.4.1/proselint.zip": {
+	"https://github.com/vale-cli/proselint/releases/download/v0.4.2/proselint.zip": {
 		"Cliches", "ClichesDiction", "ClichesGarner", "ClichesHell", "ClichesNested",
 	},
 	"https://github.com/vale-cli/write-good/releases/download/v0.5.2/write-good.zip": {"Cliches"},
 }
 
-// house lists clichés neither upstream carries. They go through the same
+// house lists clichés neither upstream's cliché rules carry. They go through the same
 // dedupe and ownership filters as the upstream phrases.
 var house = []string{
 	"800-pound gorilla",
 	"bird's-eye view",
 	"by the same token",
+	"enclosed herewith",
 	"fast-paced world",
 	"food for thought",
 	"from 30,000 feet",
@@ -55,6 +56,7 @@ var house = []string{
 	"on the same wavelength",
 	"peel back the layers",
 	"pick your brain",
+	"pursuant to your request",
 	"recipe for disaster",
 	"reinventing the wheel",
 	"rocket science",
