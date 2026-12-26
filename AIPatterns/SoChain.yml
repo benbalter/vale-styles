@@ -1,0 +1,45 @@
+extends: script
+message: "This document leans on ', so' clauses (four or more, at least four per 1,000 words). Split some into their own sentences, or lead with the reason."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/SoChain.yml
+level: suggestion
+scope: raw
+# ", so" tacked onto sentence after sentence. One is ordinary grammar, so this
+# counts the whole document and marks the fourth. In Ben's posts the clause
+# runs 0.35 per 1,000 words before 2022-12 and 1.51 after, and no older post
+# reaches this threshold. ConsequenceClause flags one narrow shape of it.
+script: |
+  text := import("text")
+  matches := []
+  skip := {that: true, far: true, on: true, many: true, much: true}
+  begins := []
+  ends := []
+  words := 0
+  fence := false
+  front := false
+  pos := 0
+  lines := text.split(scope, "\n")
+  for i, line in lines {
+    trimmed := text.trim_space(line)
+    if trimmed == "---" && (i == 0 || front) {
+      front = !front
+    } else if text.has_prefix(trimmed, "```") {
+      fence = !fence
+    } else if !fence && !front {
+      words += len(text.fields(line))
+      // Drop code spans: a hit inside one has an odd number of backticks before it.
+      found := text.re_find(`(?i), so ([a-z]+)`, line, -1)
+      if found != undefined {
+        for m in found {
+          ticks := text.count(line[:m[0].begin], "`")
+          if ticks % 2 == 0 && !skip[text.to_lower(m[1].text)] {
+            begins = append(begins, pos + m[0].begin)
+            ends = append(ends, pos + m[0].end)
+          }
+        }
+      }
+    }
+    pos += len(line) + 1
+  }
+  if len(begins) >= 4 && len(begins) * 1000 >= words * 4 {
+    matches = append(matches, {begin: begins[3], end: ends[3]})
+  }

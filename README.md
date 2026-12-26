@@ -37,7 +37,7 @@ version, so CI and a laptop running different Vale releases end up enforcing
 different rules.
 
 ```ini
-Packages = https://github.com/vale-cli/write-good/releases/download/v0.5.1/write-good.zip, https://github.com/vale-cli/proselint/releases/download/v0.4.0/proselint.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.22/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.22/AIPatterns.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.22/BenBalterConfig.zip
+Packages = https://github.com/vale-cli/write-good/releases/download/v0.5.2/write-good.zip, https://github.com/vale-cli/proselint/releases/download/v0.4.2/proselint.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.22/BenBalter.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.22/AIPatterns.zip, https://github.com/benbalter/vale-styles/releases/download/v0.0.22/BenBalterConfig.zip
 ```
 
 Vale reads it before your own `.vale.ini`, so you can still turn any of those
@@ -147,10 +147,12 @@ Krishna Sunkam's [vale-ai-tells](https://github.com/krishnasunkam/vale-ai-tells)
 | `PerformativeEnthusiasm` | error | "Great question!", "Excellent point!". |
 | `PlainWords` | warning | Inflated words with plain substitutes. |
 | `Puffery` | warning | Importance puffery ("a pivotal moment", "plays a crucial role"). |
+| `Quietly` | suggestion | "Quietly" as a hush ("the format quietly decides who participates"). |
 | `RhetoricalQuestions` | suggestion | Self-answered setups ("So why does this matter?"). |
 | `SetupPhrases` | warning | "When it comes to", "In today's world". |
 | `ShadowBoxing` | suggestion | Defenses and rejected options nobody raised ("A tempting approach would be", "This is not to say"). |
 | `Signposts` | error | Signposts that announce a twist instead of delivering one. |
+| `SoChain` | suggestion | A document that leans on ", so" clauses: four or more, at least four per 1,000 words. |
 | `ThePart` | suggestion | "The hard part is", "the part that matters": staging a point instead of naming it. |
 | `ThisConstructions` | error | "This ensures", "This allows" constructions. |
 | `TrailingAnalysis` | warning | Fake analysis in a trailing clause (", highlighting the team's commitment"). |

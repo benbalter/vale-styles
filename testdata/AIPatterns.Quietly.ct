@@ -1,0 +1,4 @@
+$ cdf ${REPO}/fixtures/AIPatterns.Quietly
+$ vale --output=line --sort --normalize --relative --no-global --no-exit test.md
+test.md:3:12:AIPatterns.Quietly:'quietly' adds a hush the sentence may not need. Say what went unnoticed and by whom, or cut it.
+test.md:5:1:AIPatterns.Quietly:'Quietly' adds a hush the sentence may not need. Say what went unnoticed and by whom, or cut it.

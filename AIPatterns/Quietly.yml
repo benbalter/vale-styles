@@ -1,0 +1,10 @@
+extends: existence
+message: "'%s' adds a hush the sentence may not need. Say what went unnoticed and by whom, or cut it."
+link: https://github.com/benbalter/vale-styles/blob/main/AIPatterns/Quietly.yml
+ignorecase: true
+level: suggestion
+# "The format quietly decides who participates." Ben's posts used it 0.02
+# times per 1,000 words before 2022-12 and 0.30 after, across several posts. A
+# suggestion, because the older posts do use it now and then.
+tokens:
+  - quietly
